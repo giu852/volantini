@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T05:29:49.198004+00:00",
+ "aggiornato": "2026-12-04T06:25:55.271734+00:00",
  "periodi": {
   "MPreis": "VEN 27.11. – VEN 11.12.",
   "Lidl": "03.12. – 09.12.",
@@ -15,7 +15,7 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 70,
+   "n": 66,
    "periodo": "03.12. – 09.12. (dal sito)"
   },
   {
@@ -35,19 +35,16 @@
    "al": "2026-12-09",
    "url": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-3-12-al-9-12-volantino-settimanale-NAZ/ar/700",
    "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a21d23-2ea0-7c3b-a8ae-d1310adf1299/Offerte-valide-dal-3-12-al-9-12-Volantino-settimanale-00.pdf",
-   "pagine": 71,
+   "pagine": 73,
    "pagine_cibo": [
-    1,
     2,
     4,
-    6,
     7,
     8,
     9,
     10,
-    11,
     12,
-    13,
+    14,
     15,
     16,
     17,
@@ -63,10 +60,11 @@
     32,
     33,
     34,
-    62,
-    63,
-    68,
-    69
+    36,
+    37,
+    64,
+    65,
+    70
    ],
    "stato": "sito"
   },
@@ -1479,106 +1477,6 @@
    "valido_dal": null,
    "valido_al": null,
    "url": "https://www.lidl.it/p/cameo-kit-per-biscotti-di-pan-di-zenzero/p11148334",
-   "sezioni": [
-    "grandi-marche-di-natale"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "12321364",
-   "prodotto": "Strenna \"Festa di Natale\"",
-   "dettagli": null,
-   "formato": "Alla confezione",
-   "prezzo": 16.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 16.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / prodotti al cioccolato",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/strenna-festa-di-natale/p12321364",
-   "sezioni": [
-    "grandi-marche-di-natale"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "12321365",
-   "prodotto": "Confezione \"Splendore del Natale\"",
-   "dettagli": null,
-   "formato": "Alla confezione",
-   "prezzo": 16.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 16.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / prodotti al cioccolato",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/confezione-splendore-del-natale/p12321365",
-   "sezioni": [
-    "grandi-marche-di-natale"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11142527",
-   "prodotto": "Kinder Sorpresa Babbo Natale",
-   "dettagli": "1 kg = 53.20 €",
-   "formato": "75 g confezione",
-   "prezzo": 3.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 3.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Abbigliamento sportivo",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/kinder-sorpresa-babbo-natale/p11142527",
-   "sezioni": [
-    "grandi-marche-di-natale"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11007814",
-   "prodotto": "Perugina Baci Praline",
-   "dettagli": "1 kg = 39.93 €",
-   "formato": "150 g confezione",
-   "prezzo": 5.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 5.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / prodotti al cioccolato",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/perugina-baci-praline/p11007814",
    "sezioni": [
     "grandi-marche-di-natale"
    ],
