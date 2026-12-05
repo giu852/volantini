@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T06:25:55.271734+00:00",
+ "aggiornato": "2026-12-05T14:40:43.920044+00:00",
  "periodi": {
   "MPreis": "VEN 27.11. – VEN 11.12.",
   "Lidl": "03.12. – 09.12.",
@@ -15,7 +15,7 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 66,
+   "n": 70,
    "periodo": "03.12. – 09.12. (dal sito)"
   },
   {
@@ -1685,6 +1685,131 @@
    "fine": null
   },
   {
+   "id": "11106983",
+   "prodotto": "Deluxe Tartufo con cuore morbido al pistacchio",
+   "dettagli": "1 kg = 12.05 €",
+   "formato": "2x 95 g confezione",
+   "prezzo": 2.29,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 2.29,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Cibo congelato (Cibo congelato) / Gelato",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-tartufo-con-cuore-morbido-al-pistacchio/p11106983",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11148350",
+   "prodotto": "Deluxe Cheesecake al pistacchio",
+   "dettagli": "1 kg = 11.23 €",
+   "formato": "400 g confezione",
+   "prezzo": 4.49,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 4.49,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Formaggi, latticini e uova / Dolci",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-cheesecake-al-pistacchio/p11148350",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11105453",
+   "prodotto": "Deluxe Mini pandoro con crema al pistacchio",
+   "dettagli": "1 kg = 9.90 €",
+   "formato": "100 g confezione",
+   "prezzo": 0.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 0.99,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Panificio / Pasticcini",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-mini-pandoro-con-crema-al-pistacchio/p11105453",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11140088",
+   "prodotto": "Deluxe Torrone morbido",
+   "dettagli": "1 kg = 13.83 €",
+   "formato": "180 g confezione",
+   "prezzo": 2.49,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 2.49,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Dolciumi e snack / prodotti al cioccolato",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-torrone-morbido/p11140088",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11145291",
+   "prodotto": "Deluxe Panettone Pan di Neve",
+   "dettagli": "1 kg = 7.49 €",
+   "formato": "800 g confezione",
+   "prezzo": 5.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 5.99,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Panificio / Pasticcini",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-panettone-pan-di-neve/p11145291",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
    "id": "11149000",
    "prodotto": "Deluxe Pandoro con crema al gianduia",
    "dettagli": "1 kg = 7.99 €",
@@ -1952,31 +2077,6 @@
    "valido_dal": null,
    "valido_al": null,
    "url": "https://www.lidl.it/p/allini-prosecco-doc-magnum/p11002485",
-   "sezioni": [
-    "deluxe"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11144168",
-   "prodotto": "Deluxe Salame Strolghino con tartufo",
-   "dettagli": "1 kg = 24.95 €",
-   "formato": "200 g confezione",
-   "prezzo": 4.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 4.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Salumi e affettati",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/deluxe-salame-strolghino-con-tartufo/p11144168",
    "sezioni": [
     "deluxe"
    ],
