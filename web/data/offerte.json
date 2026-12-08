@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T17:30:31.857764+00:00",
+ "aggiornato": "2026-12-08T17:17:53.909727+00:00",
  "periodi": {
   "MPreis": "VEN 27.11. – VEN 11.12.",
   "Lidl": "03.12. – 16.12.",
@@ -15,7 +15,7 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 107,
+   "n": 111,
    "periodo": "03.12. – 16.12. (dal sito)"
   },
   {
@@ -607,6 +607,107 @@
    "fine": "2026-12-09"
   },
   {
+   "id": "11141712",
+   "prodotto": "- Macinato di tacchino",
+   "dettagli": "1 kg = 7.98 € · Con Lidl Plus · Dal 03.12. al 09.12.",
+   "formato": "400 g confezione",
+   "prezzo": 3.19,
+   "prezzo_precedente": 3.99,
+   "sconto_pct": 20,
+   "prezzo_effettivo": 3.19,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 20
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Pollame",
+   "valido_dal": "03.12.",
+   "valido_al": "09.12.",
+   "url": "https://www.lidl.it/p/macinato-di-tacchino/p11141712",
+   "sezioni": [
+    "lidl-plus"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-03",
+   "fine": "2026-12-09"
+  },
+  {
+   "id": "11145669",
+   "prodotto": "- Polpette di suino",
+   "dettagli": "1 kg = 8.72 € · Con Lidl Plus · Dal 03.12. al 09.12.",
+   "formato": "320 g confezione",
+   "prezzo": 2.79,
+   "prezzo_precedente": 3.59,
+   "sconto_pct": 22,
+   "prezzo_effettivo": 2.79,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 22
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Carne di maiale",
+   "valido_dal": "03.12.",
+   "valido_al": "09.12.",
+   "url": "https://www.lidl.it/p/polpette-di-suino/p11145669",
+   "sezioni": [
+    "lidl-plus"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-03",
+   "fine": "2026-12-09"
+  },
+  {
+   "id": "11009576",
+   "prodotto": "Belbake Mandorle al naturale",
+   "dettagli": "1 kg = 8.45 € · Con Lidl Plus",
+   "formato": "200 g confezione",
+   "prezzo": 1.69,
+   "prezzo_precedente": 2.49,
+   "sconto_pct": 32,
+   "prezzo_effettivo": 1.69,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 32
+   },
+   "scade_prima": null,
+   "categoria": "Dolciumi e snack / Biscotti e pasticcini",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/belbake-mandorle-al-naturale/p11009576",
+   "sezioni": [
+    "lidl-plus"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11003105",
+   "prodotto": "Milbona Caciotta bavarese",
+   "dettagli": "1 kg = 5.98 € · Con Lidl Plus · Dal 03.12. al 09.12.",
+   "formato": "500 g confezione",
+   "prezzo": 2.99,
+   "prezzo_precedente": 3.99,
+   "sconto_pct": 25,
+   "prezzo_effettivo": 2.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 25
+   },
+   "scade_prima": null,
+   "categoria": "Formaggi, latticini e uova / Formaggio",
+   "valido_dal": "03.12.",
+   "valido_al": "09.12.",
+   "url": "https://www.lidl.it/p/milbona-caciotta-bavarese/p11003105",
+   "sezioni": [
+    "lidl-plus",
+    "super-offerte"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-03",
+   "fine": "2026-12-09"
+  },
+  {
    "id": "11029360",
    "prodotto": "Favorina Biscotti al cioccolato",
    "dettagli": "1 kg = 11.27 € · Con Lidl Plus · Dal 03.12. al 09.12.",
@@ -625,7 +726,8 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-biscotti-al-cioccolato/p11029360",
    "sezioni": [
-    "lidl-plus"
+    "lidl-plus",
+    "favorina"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -650,7 +752,8 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-marrons-glaces-in-pezzi/p11147300",
    "sezioni": [
-    "lidl-plus"
+    "lidl-plus",
+    "favorina"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -675,7 +778,8 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-praline-con-latte-e-cereali-ricoperte-di-cioccolato-bianco/p11661904",
    "sezioni": [
-    "lidl-plus"
+    "lidl-plus",
+    "favorina"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -800,7 +904,8 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-torrone-morbido-alle-mandorle-tostate/p11662975",
    "sezioni": [
-    "lidl-plus"
+    "lidl-plus",
+    "favorina"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -825,7 +930,8 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-torrone-friabile-alle-mandorle-e-miele/p11662963",
    "sezioni": [
-    "lidl-plus"
+    "lidl-plus",
+    "favorina"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -850,7 +956,8 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-torroncini-alle-mandorle-ricoperti-di-cioccolato/p11527262",
    "sezioni": [
-    "lidl-plus"
+    "lidl-plus",
+    "favorina"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -875,7 +982,8 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-torroncini-alle-mandorle/p11366907",
    "sezioni": [
-    "lidl-plus"
+    "lidl-plus",
+    "favorina"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -885,7 +993,7 @@
    "id": "11150355",
    "prodotto": "Mini stella di Natale",
    "dettagli": "Con Lidl Plus · Dal 03.12. al 09.12.",
-   "formato": "In punto vendita dal 03.12. al 09.12.",
+   "formato": "",
    "prezzo": 2.78,
    "prezzo_precedente": 4.17,
    "sconto_pct": 33,
@@ -949,31 +1057,6 @@
    "valido_dal": "03.12.",
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/carosio-riso-basmati/p11002628",
-   "sezioni": [
-    "super-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-03",
-   "fine": "2026-12-09"
-  },
-  {
-   "id": "11003105",
-   "prodotto": "Milbona Caciotta bavarese",
-   "dettagli": "1 kg = 5.98 € · Con Lidl Plus · Dal 03.12. al 09.12.",
-   "formato": "500 g confezione",
-   "prezzo": 2.99,
-   "prezzo_precedente": 3.99,
-   "sconto_pct": 25,
-   "prezzo_effettivo": 2.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 25
-   },
-   "scade_prima": null,
-   "categoria": "Formaggi, latticini e uova / Formaggio",
-   "valido_dal": "03.12.",
-   "valido_al": "09.12.",
-   "url": "https://www.lidl.it/p/milbona-caciotta-bavarese/p11003105",
    "sezioni": [
     "super-offerte"
    ],
@@ -1949,6 +2032,31 @@
    "valido_dal": null,
    "valido_al": null,
    "url": "https://www.lidl.it/p/favorina-monete-di-cioccolato-al-latte/p11143741",
+   "sezioni": [
+    "favorina"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11007569",
+   "prodotto": "Favorina Peluche con praline di cioccolato al latte",
+   "dettagli": null,
+   "formato": "Alla confezione",
+   "prezzo": 5.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 5.99,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Dolciumi e snack / prodotti al cioccolato",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/favorina-peluche-con-praline-di-cioccolato-al-latte/p11007569",
    "sezioni": [
     "favorina"
    ],
