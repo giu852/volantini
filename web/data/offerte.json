@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T17:17:53.909727+00:00",
+ "aggiornato": "2026-12-09T19:21:12.406027+00:00",
  "periodi": {
   "MPreis": "VEN 27.11. – VEN 11.12.",
   "Lidl": "03.12. – 16.12.",
@@ -15,7 +15,7 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 111,
+   "n": 117,
    "periodo": "03.12. – 16.12. (dal sito)"
   },
   {
@@ -607,107 +607,6 @@
    "fine": "2026-12-09"
   },
   {
-   "id": "11141712",
-   "prodotto": "- Macinato di tacchino",
-   "dettagli": "1 kg = 7.98 € · Con Lidl Plus · Dal 03.12. al 09.12.",
-   "formato": "400 g confezione",
-   "prezzo": 3.19,
-   "prezzo_precedente": 3.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 3.19,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "03.12.",
-   "valido_al": "09.12.",
-   "url": "https://www.lidl.it/p/macinato-di-tacchino/p11141712",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-03",
-   "fine": "2026-12-09"
-  },
-  {
-   "id": "11145669",
-   "prodotto": "- Polpette di suino",
-   "dettagli": "1 kg = 8.72 € · Con Lidl Plus · Dal 03.12. al 09.12.",
-   "formato": "320 g confezione",
-   "prezzo": 2.79,
-   "prezzo_precedente": 3.59,
-   "sconto_pct": 22,
-   "prezzo_effettivo": 2.79,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 22
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Carne di maiale",
-   "valido_dal": "03.12.",
-   "valido_al": "09.12.",
-   "url": "https://www.lidl.it/p/polpette-di-suino/p11145669",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-03",
-   "fine": "2026-12-09"
-  },
-  {
-   "id": "11009576",
-   "prodotto": "Belbake Mandorle al naturale",
-   "dettagli": "1 kg = 8.45 € · Con Lidl Plus",
-   "formato": "200 g confezione",
-   "prezzo": 1.69,
-   "prezzo_precedente": 2.49,
-   "sconto_pct": 32,
-   "prezzo_effettivo": 1.69,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 32
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / Biscotti e pasticcini",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/belbake-mandorle-al-naturale/p11009576",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11003105",
-   "prodotto": "Milbona Caciotta bavarese",
-   "dettagli": "1 kg = 5.98 € · Con Lidl Plus · Dal 03.12. al 09.12.",
-   "formato": "500 g confezione",
-   "prezzo": 2.99,
-   "prezzo_precedente": 3.99,
-   "sconto_pct": 25,
-   "prezzo_effettivo": 2.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 25
-   },
-   "scade_prima": null,
-   "categoria": "Formaggi, latticini e uova / Formaggio",
-   "valido_dal": "03.12.",
-   "valido_al": "09.12.",
-   "url": "https://www.lidl.it/p/milbona-caciotta-bavarese/p11003105",
-   "sezioni": [
-    "lidl-plus",
-    "super-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-03",
-   "fine": "2026-12-09"
-  },
-  {
    "id": "11029360",
    "prodotto": "Favorina Biscotti al cioccolato",
    "dettagli": "1 kg = 11.27 € · Con Lidl Plus · Dal 03.12. al 09.12.",
@@ -726,8 +625,7 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-biscotti-al-cioccolato/p11029360",
    "sezioni": [
-    "lidl-plus",
-    "favorina"
+    "lidl-plus"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -752,8 +650,7 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-marrons-glaces-in-pezzi/p11147300",
    "sezioni": [
-    "lidl-plus",
-    "favorina"
+    "lidl-plus"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -778,8 +675,7 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-praline-con-latte-e-cereali-ricoperte-di-cioccolato-bianco/p11661904",
    "sezioni": [
-    "lidl-plus",
-    "favorina"
+    "lidl-plus"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -904,8 +800,7 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-torrone-morbido-alle-mandorle-tostate/p11662975",
    "sezioni": [
-    "lidl-plus",
-    "favorina"
+    "lidl-plus"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -930,8 +825,7 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-torrone-friabile-alle-mandorle-e-miele/p11662963",
    "sezioni": [
-    "lidl-plus",
-    "favorina"
+    "lidl-plus"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -956,8 +850,7 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-torroncini-alle-mandorle-ricoperti-di-cioccolato/p11527262",
    "sezioni": [
-    "lidl-plus",
-    "favorina"
+    "lidl-plus"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -982,8 +875,7 @@
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/favorina-torroncini-alle-mandorle/p11366907",
    "sezioni": [
-    "lidl-plus",
-    "favorina"
+    "lidl-plus"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-03",
@@ -1057,6 +949,31 @@
    "valido_dal": "03.12.",
    "valido_al": "09.12.",
    "url": "https://www.lidl.it/p/carosio-riso-basmati/p11002628",
+   "sezioni": [
+    "super-offerte"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-03",
+   "fine": "2026-12-09"
+  },
+  {
+   "id": "11003105",
+   "prodotto": "Milbona Caciotta bavarese",
+   "dettagli": "1 kg = 5.98 € · Con Lidl Plus · Dal 03.12. al 09.12.",
+   "formato": "500 g confezione",
+   "prezzo": 2.99,
+   "prezzo_precedente": 3.99,
+   "sconto_pct": 25,
+   "prezzo_effettivo": 2.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 25
+   },
+   "scade_prima": null,
+   "categoria": "Formaggi, latticini e uova / Formaggio",
+   "valido_dal": "03.12.",
+   "valido_al": "09.12.",
+   "url": "https://www.lidl.it/p/milbona-caciotta-bavarese/p11003105",
    "sezioni": [
     "super-offerte"
    ],
@@ -2040,31 +1957,6 @@
    "fine": null
   },
   {
-   "id": "11007569",
-   "prodotto": "Favorina Peluche con praline di cioccolato al latte",
-   "dettagli": null,
-   "formato": "Alla confezione",
-   "prezzo": 5.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 5.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / prodotti al cioccolato",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/favorina-peluche-con-praline-di-cioccolato-al-latte/p11007569",
-   "sezioni": [
-    "favorina"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
    "id": "11151069",
    "prodotto": "Spinaci",
    "dettagli": "1 kg = 2.98 € · Con Lidl Plus · Dal 10.12. al 13.12.",
@@ -2593,6 +2485,106 @@
    "fine": "2026-12-16"
   },
   {
+   "id": "11140018",
+   "prodotto": "- Rollini dorati di suino con spinaci",
+   "dettagli": "1 kg = 5.98 € · Dal 10.12. al 16.12.",
+   "formato": "500 g confezione",
+   "prezzo": 2.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 2.99,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Carne di maiale",
+   "valido_dal": "10.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/rollini-dorati-di-suino-con-spinaci/p11140018",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-16"
+  },
+  {
+   "id": "11143370",
+   "prodotto": "- Cotoletta di tacchino e pollo",
+   "dettagli": "1 kg = 3.98 € · Dal 10.12. al 16.12.",
+   "formato": "440 g confezione",
+   "prezzo": 1.75,
+   "prezzo_precedente": 2.19,
+   "sconto_pct": 20,
+   "prezzo_effettivo": 1.75,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 20
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Pollame",
+   "valido_dal": "10.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/cotoletta-di-tacchino-e-pollo/p11143370",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-16"
+  },
+  {
+   "id": "11150094",
+   "prodotto": "Gastronomia Di Mare Filetto di orata",
+   "dettagli": "1 kg = 18.65 € · Dal 10.12. al 16.12.",
+   "formato": "230 g confezione",
+   "prezzo": 4.29,
+   "prezzo_precedente": 5.49,
+   "sconto_pct": 21,
+   "prezzo_effettivo": 4.29,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 21
+   },
+   "scade_prima": null,
+   "categoria": "Pesce e frutti di mare",
+   "valido_dal": "10.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/gastronomia-di-mare-filetto-di-orata/p11150094",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-16"
+  },
+  {
+   "id": "11150751",
+   "prodotto": "Gastronomia Di Mare Filetto di salmone marinato",
+   "dettagli": "1 kg = 19.16 € · Con Lidl Plus · Dal 10.12. al 16.12.",
+   "formato": "250 g confezione",
+   "prezzo": 4.79,
+   "prezzo_precedente": 5.99,
+   "sconto_pct": 20,
+   "prezzo_effettivo": 4.79,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 20
+   },
+   "scade_prima": null,
+   "categoria": "Pesce e frutti di mare",
+   "valido_dal": "10.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/gastronomia-di-mare-filetto-di-salmone-marinato/p11150751",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-16"
+  },
+  {
    "id": "11140203",
    "prodotto": "Dal Salumiere Porchetta arrosto",
    "dettagli": "1 kg = 15.75 € · Dal 10.12. al 16.12.",
@@ -2893,6 +2885,56 @@
    "fine": "2026-12-13"
   },
   {
+   "id": "11143744",
+   "prodotto": "Vemondo Bevanda vegetale Bio",
+   "dettagli": "1 l = 0.60 € · Dal 10.12. al 13.12.",
+   "formato": "2x 1 l",
+   "prezzo": 1.19,
+   "prezzo_precedente": 2.38,
+   "sconto_pct": 50,
+   "prezzo_effettivo": 1.19,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 50
+   },
+   "scade_prima": null,
+   "categoria": "Formaggi, latticini e uova / Latte e panna",
+   "valido_dal": "10.12.",
+   "valido_al": "13.12.",
+   "url": "https://www.lidl.it/p/vemondo-bevanda-vegetale-bio/p11143744",
+   "sezioni": [
+    "lidl-mega-offerte"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-13"
+  },
+  {
+   "id": "11143634",
+   "prodotto": "Realforno Biscotti Fior di grano",
+   "dettagli": "1 kg = 1.99 € · Dal 10.12. al 13.12.",
+   "formato": "700 g confezione",
+   "prezzo": 1.39,
+   "prezzo_precedente": 1.99,
+   "sconto_pct": 30,
+   "prezzo_effettivo": 1.39,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 30
+   },
+   "scade_prima": null,
+   "categoria": "Piatti pronti / Piatti pronti refrigerati",
+   "valido_dal": "10.12.",
+   "valido_al": "13.12.",
+   "url": "https://www.lidl.it/p/realforno-biscotti-fior-di-grano/p11143634",
+   "sezioni": [
+    "lidl-mega-offerte"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-13"
+  },
+  {
    "id": "11149284",
    "prodotto": "Balocco Pandoro",
    "dettagli": "1 kg = 5.32 €",
@@ -3085,6 +3127,106 @@
    "valido_dal": null,
    "valido_al": null,
    "url": "https://www.lidl.it/p/deluxe-ravioli-con-guancia-di-manzo-e-chianti/p11970942",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11146825",
+   "prodotto": "Deluxe Gnocchetti di Natale",
+   "dettagli": "1 kg = 3.38 €",
+   "formato": "500 g confezione",
+   "prezzo": 1.69,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 1.69,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Piatti pronti / Pasta fresca e impasti",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-gnocchetti-di-natale/p11146825",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11007294",
+   "prodotto": "Deluxe Tonno in crosta in stile tataki",
+   "dettagli": "1 kg = 19.95 €",
+   "formato": "200 g confezione",
+   "prezzo": 3.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 3.99,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Cibo congelato (Cibo congelato) / Pesce e frutti di mare surgelati",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-tonno-in-crosta-in-stile-tataki/p11007294",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11141062",
+   "prodotto": "Deluxe Bottarga di muggine",
+   "dettagli": "1 kg = 87.25 €",
+   "formato": "40 g confezione",
+   "prezzo": 3.49,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 3.49,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Pesce e frutti di mare",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-bottarga-di-muggine/p11141062",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11143960",
+   "prodotto": "Deluxe Panettone gastronomico",
+   "dettagli": "1 kg = 7.98 €",
+   "formato": "500 g confezione",
+   "prezzo": 3.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 3.99,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Panificio / Pasticcini",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-panettone-gastronomico/p11143960",
    "sezioni": [
     "deluxe"
    ],
