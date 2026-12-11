@@ -1,20 +1,20 @@
 {
- "aggiornato": "2026-12-10T21:14:44.252195+00:00",
+ "aggiornato": "2026-12-11T22:18:46.233585+00:00",
  "periodi": {
-  "MPreis": "VEN 27.11. – VEN 11.12.",
+  "MPreis": "VEN 11.12.26 – VEN 03.01.27",
   "Lidl": "10.12. – 16.12."
  },
  "fonti": [
   {
    "nome": "MPreis",
    "ok": true,
-   "n": 19,
-   "periodo": "VEN 27.11. – VEN 11.12."
+   "n": 18,
+   "periodo": "VEN 11.12.26 – VEN 03.01.27"
   },
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 59,
+   "n": 57,
    "periodo": "10.12. – 16.12. (dal sito)"
   }
  ],
@@ -38,7 +38,6 @@
     7,
     8,
     9,
-    11,
     12,
     13,
     14,
@@ -49,7 +48,6 @@
     21,
     23,
     24,
-    26,
     28,
     29,
     30,
@@ -79,12 +77,12 @@
  ],
  "offerte": [
   {
-   "prodotto": "Mila burro",
+   "prodotto": "Brimi burro Sciaves",
    "dettagli": null,
    "formato": "250 g",
    "prezzo": 2.49,
-   "prezzo_precedente": 3.79,
-   "sconto_pct": 34,
+   "prezzo_precedente": 3.99,
+   "sconto_pct": 38,
    "prezzo_effettivo": 2.49,
    "promo": {
     "tipo": "multi",
@@ -93,240 +91,35 @@
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
   },
   {
-   "prodotto": "Mila yogurt „Gusto + Gusto“",
+   "prodotto": "Latteria Vipiteno yogurt bianco o alla frutta",
    "dettagli": "gusti assortiti",
-   "formato": "150 g",
-   "prezzo": 1.35,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 0.68,
-   "promo": {
-    "tipo": "1+1"
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Brimi mozzarella",
-   "dettagli": null,
-   "formato": "conf. da 2x100 g",
-   "prezzo": 1.49,
-   "prezzo_precedente": 2.79,
-   "sconto_pct": 47,
-   "prezzo_effettivo": 1.49,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 2,
-    "unita": "conf."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Philadelphia formaggio fresco spalmabile",
-   "dettagli": "gusti assortiti",
-   "formato": "175 g",
-   "prezzo": 2.59,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 1.29,
-   "promo": {
-    "tipo": "1+1"
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Tirol Milch formaggio affettato",
-   "dettagli": "assortito",
-   "formato": "150 g",
-   "prezzo": 3.29,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 1.65,
-   "promo": {
-    "tipo": "1+1"
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Mila formaggio da taglio Monte Maria",
-   "dettagli": null,
-   "formato": "al kg",
-   "prezzo": 12.99,
-   "prezzo_precedente": 14.69,
-   "sconto_pct": 12,
-   "prezzo_effettivo": 12.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 12
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Greisinger würstel bianchi",
-   "dettagli": null,
-   "formato": "300 g",
-   "prezzo": 4.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 2.5,
-   "promo": {
-    "tipo": "1+1"
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Levoni salame Lo Speziale",
-   "dettagli": null,
-   "formato": "al kg",
-   "prezzo": 16.99,
-   "prezzo_precedente": 24.99,
-   "sconto_pct": 32,
-   "prezzo_effettivo": 16.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 32
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Rigamonti bresaola della Valtellina IGP",
-   "dettagli": null,
-   "formato": "al kg",
-   "prezzo": 29.99,
-   "prezzo_precedente": 47.99,
-   "sconto_pct": 38,
-   "prezzo_effettivo": 29.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 38
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Mila latte intero UHT",
-   "dettagli": "3,6%",
-   "formato": "1 l",
+   "formato": "500 g",
    "prezzo": 0.99,
-   "prezzo_precedente": 1.75,
-   "sconto_pct": 43,
+   "prezzo_precedente": 1.79,
+   "sconto_pct": 45,
    "prezzo_effettivo": 0.99,
    "promo": {
     "tipo": "multi",
-    "quantita": 6,
-    "unita": "conf."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Mondelez sottilette classiche",
-   "dettagli": null,
-   "formato": "200 g",
-   "prezzo": 1.59,
-   "prezzo_precedente": 2.79,
-   "sconto_pct": 43,
-   "prezzo_effettivo": 1.59,
-   "promo": {
-    "tipo": "multi",
     "quantita": 2,
-    "unita": "conf."
+    "unita": "vas."
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
   },
   {
-   "prodotto": "Pringles patatine",
-   "dettagli": "gusti assortiti",
-   "formato": "175 g",
-   "prezzo": 1.89,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 37,
-   "prezzo_effettivo": 1.89,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 3,
-    "unita": "conf."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Milka cioccolato a tavoletta",
-   "dettagli": "Latte, Nocciola, Caramello Nocciola o Arachidi Caramello",
-   "formato": "250 - 300 g",
-   "prezzo": 2.49,
-   "prezzo_precedente": 4.39,
-   "sconto_pct": 43,
-   "prezzo_effettivo": 2.49,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 3,
-    "unita": "conf."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Cuore olio di mais",
-   "dettagli": null,
-   "formato": "1 l",
-   "prezzo": 3.99,
-   "prezzo_precedente": 5.69,
+   "prodotto": "M. Siebenförcher canederli",
+   "dettagli": "refrigerati, gusti assortiti",
+   "formato": "230 - 320 g",
+   "prezzo": 3.49,
+   "prezzo_precedente": 4.99,
    "sconto_pct": 30,
-   "prezzo_effettivo": 3.99,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 2,
-    "unita": "bott."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Lavazza caffè Qualità Rossa",
-   "dettagli": "macinato",
-   "formato": "conf. da 2x250 g",
-   "prezzo": 7.99,
-   "prezzo_precedente": 13.29,
-   "sconto_pct": 40,
-   "prezzo_effettivo": 7.99,
+   "prezzo_effettivo": 3.49,
    "promo": {
     "tipo": "multi",
     "quantita": 2,
@@ -334,78 +127,268 @@
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
   },
   {
-   "prodotto": "Jacobs Cronat",
-   "dettagli": "caffè solubile, aroma dolce o intenso",
-   "formato": "200 g",
-   "prezzo": 14.99,
+   "prodotto": "Rana lasagne",
+   "dettagli": "refrigerate, gusti assortiti",
+   "formato": "350 g",
+   "prezzo": 5.59,
    "prezzo_precedente": null,
    "sconto_pct": null,
-   "prezzo_effettivo": 7.5,
+   "prezzo_effettivo": 2.79,
    "promo": {
     "tipo": "1+1"
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
   },
   {
-   "prodotto": "Mezzacorona Teroldego Rotaliano o Chardonnay DOC",
-   "dettagli": "Trentino",
+   "prodotto": "Windegger speck IGP",
+   "dettagli": null,
+   "formato": "400 g",
+   "prezzo": 6.99,
+   "prezzo_precedente": 11.99,
+   "sconto_pct": 42,
+   "prezzo_effettivo": 6.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 42
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Levoni Levonetto Ungherese",
+   "dettagli": "salame",
+   "formato": "al kg",
+   "prezzo": 16.99,
+   "prezzo_precedente": 26.99,
+   "sconto_pct": 37,
+   "prezzo_effettivo": 16.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 37
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Mila formaggio a pasta dura Alta Badia",
+   "dettagli": null,
+   "formato": "al kg",
+   "prezzo": 16.99,
+   "prezzo_precedente": 22.1,
+   "sconto_pct": 23,
+   "prezzo_effettivo": 16.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 23
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Barilla pasta",
+   "dettagli": "assortita, formati classici",
+   "formato": "500 g",
+   "prezzo": 0.69,
+   "prezzo_precedente": 1.05,
+   "sconto_pct": 34,
+   "prezzo_effettivo": 0.69,
+   "promo": {
+    "tipo": "multi",
+    "quantita": 3,
+    "unita": "conf."
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Rieper farina di grano tenero",
+   "dettagli": "tipo 00 blu",
+   "formato": "1 kg",
+   "prezzo": 0.99,
+   "prezzo_precedente": 1.65,
+   "sconto_pct": 40,
+   "prezzo_effettivo": 0.99,
+   "promo": {
+    "tipo": "multi",
+    "quantita": 10,
+    "unita": "conf."
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Lindt Lindor cioccolato a tavoletta",
+   "dettagli": "gusti assortiti",
+   "formato": "100 g",
+   "prezzo": 1.99,
+   "prezzo_precedente": 3.29,
+   "sconto_pct": 40,
+   "prezzo_effettivo": 1.99,
+   "promo": {
+    "tipo": "multi",
+    "quantita": 2,
+    "unita": "conf."
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Darbo confettura",
+   "dettagli": "gusti assortiti",
+   "formato": "450 g",
+   "prezzo": 3.49,
+   "prezzo_precedente": 4.85,
+   "sconto_pct": 28,
+   "prezzo_effettivo": 3.49,
+   "promo": {
+    "tipo": "multi",
+    "quantita": 2,
+    "unita": "vas."
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Rapso 100% olio di colza",
+   "dettagli": null,
    "formato": "750 ml",
+   "prezzo": 3.49,
+   "prezzo_precedente": 5.99,
+   "sconto_pct": 42,
+   "prezzo_effettivo": 3.49,
+   "promo": {
+    "tipo": "multi",
+    "quantita": 2,
+    "unita": "bott."
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Nutella",
+   "dettagli": null,
+   "formato": "950 g",
+   "prezzo": 5.99,
+   "prezzo_precedente": 7.49,
+   "sconto_pct": 20,
+   "prezzo_effettivo": 5.99,
+   "promo": {
+    "tipo": "multi",
+    "quantita": 2,
+    "unita": "vas."
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Nescafé Gold",
+   "dettagli": "caffè solubile, aromi diversi",
+   "formato": "200 g",
+   "prezzo": 19.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 9.99,
+   "promo": {
+    "tipo": "1+1"
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Coca Cola o Coca Cola Zero",
+   "dettagli": "conf. doppia",
+   "formato": "2x1,5 L PET",
+   "prezzo": 2.99,
+   "prezzo_precedente": 3.69,
+   "sconto_pct": 19,
+   "prezzo_effettivo": 2.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 19
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Cantina Gries Lagrein DOC",
+   "dettagli": null,
+   "formato": "750 ml",
+   "prezzo": 6.99,
+   "prezzo_precedente": 11.99,
+   "sconto_pct": 42,
+   "prezzo_effettivo": 6.99,
+   "promo": {
+    "tipo": "multi",
+    "quantita": 2,
+    "unita": "bott."
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
+  },
+  {
+   "prodotto": "Purina One cibo secco per gatti",
+   "dettagli": "gusti assortiti",
+   "formato": "800 g",
    "prezzo": 3.99,
-   "prezzo_precedente": 6.99,
-   "sconto_pct": 43,
+   "prezzo_precedente": 5.89,
+   "sconto_pct": 32,
    "prezzo_effettivo": 3.99,
    "promo": {
     "tipo": "multi",
     "quantita": 2,
-    "unita": "bott."
+    "unita": "conf."
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
   },
   {
-   "prodotto": "Valdo prosecco marca oro DOCG",
-   "dettagli": "Valdobbiadene",
-   "formato": "750 ml",
-   "prezzo": 4.99,
-   "prezzo_precedente": 6.69,
-   "sconto_pct": 25,
-   "prezzo_effettivo": 4.99,
+   "prodotto": "Finish Powerball tabs XXL o polvere",
+   "dettagli": "detersivo per lavastoviglie, assortito",
+   "formato": "439 - 3.000 g",
+   "prezzo": 10.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 5.5,
    "promo": {
-    "tipo": "multi",
-    "quantita": 2,
-    "unita": "bott"
+    "tipo": "1+1"
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
-  },
-  {
-   "prodotto": "Amaro Montenegro",
-   "dettagli": null,
-   "formato": "700 ml",
-   "prezzo": 11.99,
-   "prezzo_precedente": 14.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 11.99,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 2,
-    "unita": "bott."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-11-27",
-   "fine": "2026-12-11"
+   "inizio": "2026-12-11",
+   "fine": "2027-01-03"
   },
   {
    "id": "11151069",
@@ -508,6 +491,106 @@
    "negozio": "Lidl",
    "inizio": "2026-12-10",
    "fine": "2026-12-13"
+  },
+  {
+   "id": "11151094",
+   "prodotto": "Pomodoro costoluto",
+   "dettagli": "1 kg = 4.38 € · Con Lidl Plus · Dal 10.12. al 16.12.",
+   "formato": "500 g confezione",
+   "prezzo": 2.19,
+   "prezzo_precedente": 3.49,
+   "sconto_pct": 37,
+   "prezzo_effettivo": 2.19,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 37
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / Verdure",
+   "valido_dal": "10.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/pomodoro-costoluto/p11151094",
+   "sezioni": [
+    "lidl-plus"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-16"
+  },
+  {
+   "id": "11029720",
+   "prodotto": "Verza sfusa",
+   "dettagli": "Con Lidl Plus · Dal 10.12. al 16.12.",
+   "formato": "Sfusa",
+   "prezzo": 0.99,
+   "prezzo_precedente": 1.29,
+   "sconto_pct": 23,
+   "prezzo_effettivo": 0.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 23
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / Verdure",
+   "valido_dal": "10.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/verza-sfusa/p11029720",
+   "sezioni": [
+    "lidl-plus"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-16"
+  },
+  {
+   "id": "11151201",
+   "prodotto": "Patate degli Ausoni",
+   "dettagli": "1 kg = 1.33 € · Con Lidl Plus · Dal 14.12. al 16.12.",
+   "formato": "1,5 kg rete",
+   "prezzo": 1.99,
+   "prezzo_precedente": 2.69,
+   "sconto_pct": 26,
+   "prezzo_effettivo": 1.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 26
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / Verdure",
+   "valido_dal": "14.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/patate-degli-ausoni/p11151201",
+   "sezioni": [
+    "lidl-plus"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-14",
+   "fine": "2026-12-16"
+  },
+  {
+   "id": "11029973",
+   "prodotto": "Pere Abate",
+   "dettagli": "Con Lidl Plus · Dal 14.12. al 16.12.",
+   "formato": "1 kg confezione",
+   "prezzo": 1.99,
+   "prezzo_precedente": 2.99,
+   "sconto_pct": 33,
+   "prezzo_effettivo": 1.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 33
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / La frutta",
+   "valido_dal": "14.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/pere-abate/p11029973",
+   "sezioni": [
+    "lidl-plus"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-14",
+   "fine": "2026-12-16"
   },
   {
    "id": "11146373",
@@ -1336,56 +1419,6 @@
    "fine": "2026-12-13"
   },
   {
-   "id": "11143744",
-   "prodotto": "Vemondo Bevanda vegetale Bio",
-   "dettagli": "1 l = 0.60 € · Dal 10.12. al 13.12.",
-   "formato": "2x 1 l",
-   "prezzo": 1.19,
-   "prezzo_precedente": 2.38,
-   "sconto_pct": 50,
-   "prezzo_effettivo": 1.19,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 50
-   },
-   "scade_prima": null,
-   "categoria": "Formaggi, latticini e uova / Latte e panna",
-   "valido_dal": "10.12.",
-   "valido_al": "13.12.",
-   "url": "https://www.lidl.it/p/vemondo-bevanda-vegetale-bio/p11143744",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-10",
-   "fine": "2026-12-13"
-  },
-  {
-   "id": "11143634",
-   "prodotto": "Realforno Biscotti Fior di grano",
-   "dettagli": "1 kg = 1.99 € · Dal 10.12. al 13.12.",
-   "formato": "700 g confezione",
-   "prezzo": 1.39,
-   "prezzo_precedente": 1.99,
-   "sconto_pct": 30,
-   "prezzo_effettivo": 1.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 30
-   },
-   "scade_prima": null,
-   "categoria": "Piatti pronti / Piatti pronti refrigerati",
-   "valido_dal": "10.12.",
-   "valido_al": "13.12.",
-   "url": "https://www.lidl.it/p/realforno-biscotti-fior-di-grano/p11143634",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-10",
-   "fine": "2026-12-13"
-  },
-  {
    "id": "11149284",
    "prodotto": "Balocco Pandoro",
    "dettagli": "1 kg = 5.32 €",
@@ -1578,106 +1611,6 @@
    "valido_dal": null,
    "valido_al": null,
    "url": "https://www.lidl.it/p/deluxe-ravioli-con-guancia-di-manzo-e-chianti/p11970942",
-   "sezioni": [
-    "deluxe"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11146825",
-   "prodotto": "Deluxe Gnocchetti di Natale",
-   "dettagli": "1 kg = 3.38 €",
-   "formato": "500 g confezione",
-   "prezzo": 1.69,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 1.69,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Piatti pronti / Pasta fresca e impasti",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/deluxe-gnocchetti-di-natale/p11146825",
-   "sezioni": [
-    "deluxe"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11007294",
-   "prodotto": "Deluxe Tonno in crosta in stile tataki",
-   "dettagli": "1 kg = 19.95 €",
-   "formato": "200 g confezione",
-   "prezzo": 3.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 3.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Cibo congelato (Cibo congelato) / Pesce e frutti di mare surgelati",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/deluxe-tonno-in-crosta-in-stile-tataki/p11007294",
-   "sezioni": [
-    "deluxe"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11141062",
-   "prodotto": "Deluxe Bottarga di muggine",
-   "dettagli": "1 kg = 87.25 €",
-   "formato": "40 g confezione",
-   "prezzo": 3.49,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 3.49,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/deluxe-bottarga-di-muggine/p11141062",
-   "sezioni": [
-    "deluxe"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11143960",
-   "prodotto": "Deluxe Panettone gastronomico",
-   "dettagli": "1 kg = 7.98 €",
-   "formato": "500 g confezione",
-   "prezzo": 3.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 3.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Panificio / Pasticcini",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/deluxe-panettone-gastronomico/p11143960",
    "sezioni": [
     "deluxe"
    ],
