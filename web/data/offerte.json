@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T22:18:46.233585+00:00",
+ "aggiornato": "2026-12-12T21:00:44.336757+00:00",
  "periodi": {
   "MPreis": "VEN 11.12.26 – VEN 03.01.27",
   "Lidl": "10.12. – 16.12."
@@ -14,7 +14,7 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 57,
+   "n": 53,
    "periodo": "10.12. – 16.12. (dal sito)"
   }
  ],
@@ -1011,106 +1011,6 @@
    "valido_dal": "10.12.",
    "valido_al": "16.12.",
    "url": "https://www.lidl.it/p/polpettone-rustico/p11141679",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-10",
-   "fine": "2026-12-16"
-  },
-  {
-   "id": "11140018",
-   "prodotto": "- Rollini dorati di suino con spinaci",
-   "dettagli": "1 kg = 5.98 € · Dal 10.12. al 16.12.",
-   "formato": "500 g confezione",
-   "prezzo": 2.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 2.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Carne di maiale",
-   "valido_dal": "10.12.",
-   "valido_al": "16.12.",
-   "url": "https://www.lidl.it/p/rollini-dorati-di-suino-con-spinaci/p11140018",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-10",
-   "fine": "2026-12-16"
-  },
-  {
-   "id": "11143370",
-   "prodotto": "- Cotoletta di tacchino e pollo",
-   "dettagli": "1 kg = 3.98 € · Dal 10.12. al 16.12.",
-   "formato": "440 g confezione",
-   "prezzo": 1.75,
-   "prezzo_precedente": 2.19,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 1.75,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "10.12.",
-   "valido_al": "16.12.",
-   "url": "https://www.lidl.it/p/cotoletta-di-tacchino-e-pollo/p11143370",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-10",
-   "fine": "2026-12-16"
-  },
-  {
-   "id": "11150094",
-   "prodotto": "Gastronomia Di Mare Filetto di orata",
-   "dettagli": "1 kg = 18.65 € · Dal 10.12. al 16.12.",
-   "formato": "230 g confezione",
-   "prezzo": 4.29,
-   "prezzo_precedente": 5.49,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 4.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "10.12.",
-   "valido_al": "16.12.",
-   "url": "https://www.lidl.it/p/gastronomia-di-mare-filetto-di-orata/p11150094",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-10",
-   "fine": "2026-12-16"
-  },
-  {
-   "id": "11150751",
-   "prodotto": "Gastronomia Di Mare Filetto di salmone marinato",
-   "dettagli": "1 kg = 19.16 € · Con Lidl Plus · Dal 10.12. al 16.12.",
-   "formato": "250 g confezione",
-   "prezzo": 4.79,
-   "prezzo_precedente": 5.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 4.79,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "10.12.",
-   "valido_al": "16.12.",
-   "url": "https://www.lidl.it/p/gastronomia-di-mare-filetto-di-salmone-marinato/p11150751",
    "sezioni": [
     "carne-e-pesce"
    ],
