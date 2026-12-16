@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T01:31:52.413759+00:00",
+ "aggiornato": "2026-12-16T16:18:38.981574+00:00",
  "periodi": {
   "MPreis": "VEN 11.12.26 – VEN 03.01.27",
   "Lidl": "10.12. – 27.12."
@@ -14,7 +14,7 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 79,
+   "n": 82,
    "periodo": "10.12. – 27.12. (dal sito)"
   }
  ],
@@ -70,10 +70,11 @@
    "al": "2026-12-27",
    "url": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale-NAZ-ASS/ar/65",
    "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a26579-e438-7dc8-9bee-155fe7fe8ceb/Offerte-valide-dal-17-12-al-27-12-Volantino-settimanale-00.pdf",
-   "pagine": 78,
+   "pagine": 80,
    "pagine_cibo": [
     1,
     2,
+    3,
     4,
     5,
     6,
@@ -84,9 +85,11 @@
     11,
     13,
     14,
+    16,
     18,
     19,
     22,
+    23,
     24,
     25,
     26,
@@ -95,12 +98,12 @@
     29,
     30,
     31,
-    43,
-    47,
-    62,
+    32,
+    33,
+    45,
+    49,
     64,
-    65,
-    76
+    66
    ],
    "stato": "sito"
   },
@@ -546,7 +549,8 @@
    "valido_al": "16.12.",
    "url": "https://www.lidl.it/p/gastronomia-di-mare-filetto-di-salmone-marinato/p11150751",
    "sezioni": [
-    "lidl-plus"
+    "lidl-plus",
+    "carne-e-pesce"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-10",
@@ -972,6 +976,81 @@
    "valido_dal": "10.12.",
    "valido_al": "16.12.",
    "url": "https://www.lidl.it/p/polpettone-rustico/p11141679",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-16"
+  },
+  {
+   "id": "11140018",
+   "prodotto": "Rollini dorati di suino con spinaci",
+   "dettagli": "1 kg = 5.98 € · Dal 10.12. al 16.12.",
+   "formato": "500 g confezione",
+   "prezzo": 2.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 2.99,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Carne di maiale",
+   "valido_dal": "10.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/rollini-dorati-di-suino-con-spinaci/p11140018",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-16"
+  },
+  {
+   "id": "11143370",
+   "prodotto": "Cotoletta di tacchino e pollo",
+   "dettagli": "1 kg = 3.98 € · Dal 10.12. al 16.12.",
+   "formato": "440 g confezione",
+   "prezzo": 1.75,
+   "prezzo_precedente": 2.19,
+   "sconto_pct": 20,
+   "prezzo_effettivo": 1.75,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 20
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Pollame",
+   "valido_dal": "10.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/cotoletta-di-tacchino-e-pollo/p11143370",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-10",
+   "fine": "2026-12-16"
+  },
+  {
+   "id": "11150094",
+   "prodotto": "Gastronomia Di Mare Filetto di orata",
+   "dettagli": "1 kg = 18.65 € · Dal 10.12. al 16.12.",
+   "formato": "230 g confezione",
+   "prezzo": 4.29,
+   "prezzo_precedente": 5.49,
+   "sconto_pct": 21,
+   "prezzo_effettivo": 4.29,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 21
+   },
+   "scade_prima": null,
+   "categoria": "Pesce e frutti di mare",
+   "valido_dal": "10.12.",
+   "valido_al": "16.12.",
+   "url": "https://www.lidl.it/p/gastronomia-di-mare-filetto-di-orata/p11150094",
    "sezioni": [
     "carne-e-pesce"
    ],
