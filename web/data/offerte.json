@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T11:54:15.762663+00:00",
+ "aggiornato": "2026-12-18T11:34:10.325441+00:00",
  "periodi": {
   "MPreis": "VEN 11.12.26 – VEN 03.01.27",
   "Lidl": "17.12. – 27.12."
@@ -28,11 +28,10 @@
    "al": "2026-12-27",
    "url": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale-NAZ-ASS/ar/65",
    "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a26579-e438-7dc8-9bee-155fe7fe8ceb/Offerte-valide-dal-17-12-al-27-12-Volantino-settimanale-00.pdf",
-   "pagine": 80,
+   "pagine": 82,
    "pagine_cibo": [
     1,
     2,
-    3,
     4,
     5,
     6,
@@ -42,12 +41,10 @@
     10,
     11,
     13,
-    14,
     16,
-    18,
     19,
-    22,
-    23,
+    20,
+    21,
     24,
     25,
     26,
@@ -58,10 +55,12 @@
     31,
     32,
     33,
-    45,
-    49,
-    64,
-    66
+    34,
+    35,
+    47,
+    51,
+    66,
+    69
    ],
    "stato": "sito"
   },
@@ -401,7 +400,7 @@
   },
   {
    "id": "11151084",
-   "prodotto": "Qualité Suisse Pomodori ciliegino Pachino IGP",
+   "prodotto": "Deluxe Pomodori ciliegino Pachino IGP",
    "dettagli": "1 kg = 5.97 € · Con Lidl Plus · Dal 17.12. al 20.12.",
    "formato": "300 g confezione",
    "prezzo": 1.79,
@@ -416,7 +415,7 @@
    "categoria": "Frutta e verdura / Verdure",
    "valido_dal": "17.12.",
    "valido_al": "20.12.",
-   "url": "https://www.lidl.it/p/pomodori-ciliegino-pachino-igp/p11151084",
+   "url": "https://www.lidl.it/p/deluxe-pomodori-ciliegino-pachino-igp/p11151084",
    "sezioni": [
     "lidl-plus",
     "frutta-e-verdura"
