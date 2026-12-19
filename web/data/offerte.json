@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T11:34:10.325441+00:00",
+ "aggiornato": "2026-12-19T10:58:41.259487+00:00",
  "periodi": {
   "MPreis": "VEN 11.12.26 – VEN 03.01.27",
   "Lidl": "17.12. – 27.12."
@@ -14,7 +14,7 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 45,
+   "n": 38,
    "periodo": "17.12. – 27.12. (dal sito)"
   }
  ],
@@ -28,40 +28,8 @@
    "al": "2026-12-27",
    "url": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale-NAZ-ASS/ar/65",
    "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a26579-e438-7dc8-9bee-155fe7fe8ceb/Offerte-valide-dal-17-12-al-27-12-Volantino-settimanale-00.pdf",
-   "pagine": 82,
-   "pagine_cibo": [
-    1,
-    2,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    13,
-    16,
-    19,
-    20,
-    21,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    47,
-    51,
-    66,
-    69
-   ],
+   "pagine": 83,
+   "pagine_cibo": [],
    "stato": "sito"
   },
   {
@@ -400,7 +368,7 @@
   },
   {
    "id": "11151084",
-   "prodotto": "Deluxe Pomodori ciliegino Pachino IGP",
+   "prodotto": "Qualité Suisse Pomodori ciliegino Pachino IGP",
    "dettagli": "1 kg = 5.97 € · Con Lidl Plus · Dal 17.12. al 20.12.",
    "formato": "300 g confezione",
    "prezzo": 1.79,
@@ -415,7 +383,7 @@
    "categoria": "Frutta e verdura / Verdure",
    "valido_dal": "17.12.",
    "valido_al": "20.12.",
-   "url": "https://www.lidl.it/p/deluxe-pomodori-ciliegino-pachino-igp/p11151084",
+   "url": "https://www.lidl.it/p/pomodori-ciliegino-pachino-igp/p11151084",
    "sezioni": [
     "lidl-plus",
     "frutta-e-verdura"
@@ -497,207 +465,6 @@
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-21",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11140229",
-   "prodotto": "Salsiccia di suino alla toscana",
-   "dettagli": "1 kg = 6.58 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "500 g confezione",
-   "prezzo": 3.29,
-   "prezzo_precedente": 4.19,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 3.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/salsiccia-di-suino-alla-toscana/p11140229",
-   "sezioni": [
-    "lidl-plus",
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11141700",
-   "prodotto": "Hamburger di tacchino",
-   "dettagli": "1 kg = 6.23 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "4x 100 g confezione",
-   "prezzo": 2.49,
-   "prezzo_precedente": 3.39,
-   "sconto_pct": 26,
-   "prezzo_effettivo": 2.49,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 26
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/hamburger-di-tacchino/p11141700",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11148537",
-   "prodotto": "Gastronomia Di Mare Insalata di mare con verdure",
-   "dettagli": "1 kg = 9.22 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "650 g confezione",
-   "prezzo": 5.99,
-   "prezzo_precedente": 7.49,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 5.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/gastronomia-di-mare-insalata-di-mare-con-verdure/p11148537",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11139889",
-   "prodotto": "Ocean Sea Sughi pronti per pasta e risotti",
-   "dettagli": "1 kg = 6.63 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "300 g confezione",
-   "prezzo": 1.99,
-   "prezzo_precedente": 2.55,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 1.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Cibo congelato (Cibo congelato) / Pesce e frutti di mare surgelati",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/ocean-sea-sughi-pronti-per-pasta-e-risotti/p11139889",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11144248",
-   "prodotto": "Dal Salumiere Prosciutto cotto alta qualità",
-   "dettagli": "1 kg = 10.75 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "120 g confezione",
-   "prezzo": 1.29,
-   "prezzo_precedente": 1.69,
-   "sconto_pct": 23,
-   "prezzo_effettivo": 1.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 23
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Salumi e affettati",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/dal-salumiere-prosciutto-cotto-alta-qualita/p11144248",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11142973",
-   "prodotto": "Italiamo Olio extra vergine di oliva",
-   "dettagli": "1 l = 5.72 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "750 ml bottiglia",
-   "prezzo": 4.29,
-   "prezzo_precedente": 5.69,
-   "sconto_pct": 24,
-   "prezzo_effettivo": 4.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 24
-   },
-   "scade_prima": null,
-   "categoria": "Oli, spezie e salse / Oli e grassi",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/italiamo-olio-extra-vergine-di-oliva/p11142973",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11145514",
-   "prodotto": "Italiamo Mozzarella di Bufala Campana DOP",
-   "dettagli": "1 kg = 9.30 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "3x 100 g confezione",
-   "prezzo": 2.79,
-   "prezzo_precedente": 3.59,
-   "sconto_pct": 22,
-   "prezzo_effettivo": 2.79,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 22
-   },
-   "scade_prima": null,
-   "categoria": "Formaggi, latticini e uova / Formaggio",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/italiamo-mozzarella-di-bufala-campana-dop/p11145514",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11144601",
-   "prodotto": "Carosio Riso Carnaroli",
-   "dettagli": "Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "100% Italiano",
-   "prezzo": 2.19,
-   "prezzo_precedente": 2.79,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 2.19,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Scorte alimentari / Riso, pasta e legumi",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/carosio-riso-carnaroli/p11144601",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
    "fine": "2026-12-27"
   },
   {
@@ -1118,6 +885,31 @@
    "valido_dal": "17.12.",
    "valido_al": "27.12.",
    "url": "https://www.lidl.it/p/tagliata-di-petto-di-pollo/p11143816",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-17",
+   "fine": "2026-12-27"
+  },
+  {
+   "id": "11140229",
+   "prodotto": "Salsiccia di suino alla toscana",
+   "dettagli": "1 kg = 6.58 € · Con Lidl Plus · Dal 17.12. al 27.12.",
+   "formato": "500 g confezione",
+   "prezzo": 3.29,
+   "prezzo_precedente": 4.19,
+   "sconto_pct": 21,
+   "prezzo_effettivo": 3.29,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 21
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Pollame",
+   "valido_dal": "17.12.",
+   "valido_al": "27.12.",
+   "url": "https://www.lidl.it/p/salsiccia-di-suino-alla-toscana/p11140229",
    "sezioni": [
     "carne-e-pesce"
    ],
