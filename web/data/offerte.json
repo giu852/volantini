@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T12:56:58.462001+00:00",
+ "aggiornato": "2026-12-23T12:38:22.315067+00:00",
  "periodi": {
   "MPreis": "VEN 11.12.26 – VEN 03.01.27",
   "Lidl": "17.12. – 27.12."
@@ -14,7 +14,7 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 34,
+   "n": 31,
    "periodo": "17.12. – 27.12. (dal sito)"
   }
  ],
@@ -41,7 +41,9 @@
     10,
     11,
     13,
+    14,
     16,
+    17,
     19,
     20,
     21,
@@ -56,11 +58,12 @@
     33,
     36,
     37,
-    40,
     49,
     53,
     68,
-    70
+    70,
+    71,
+    84
    ],
    "stato": "sito"
   },
@@ -501,207 +504,6 @@
    "fine": "2026-12-27"
   },
   {
-   "id": "11148537",
-   "prodotto": "Gastronomia Di Mare Insalata di mare con verdure",
-   "dettagli": "1 kg = 9.22 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "650 g confezione",
-   "prezzo": 5.99,
-   "prezzo_precedente": 7.49,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 5.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/gastronomia-di-mare-insalata-di-mare-con-verdure/p11148537",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11139889",
-   "prodotto": "Ocean Sea Sughi pronti per pasta e risotti",
-   "dettagli": "1 kg = 6.63 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "300 g confezione",
-   "prezzo": 1.99,
-   "prezzo_precedente": 2.55,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 1.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Cibo congelato (Cibo congelato) / Pesce e frutti di mare surgelati",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/ocean-sea-sughi-pronti-per-pasta-e-risotti/p11139889",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11526112",
-   "prodotto": "Gastronomia Di Mare Bistecca di tonno pinna gialla",
-   "dettagli": "1 kg = 27.07 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "140 g confezione",
-   "prezzo": 3.79,
-   "prezzo_precedente": 4.99,
-   "sconto_pct": 24,
-   "prezzo_effettivo": 3.79,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 24
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/gastronomia-di-mare-bistecca-di-tonno-pinna-gialla/p11526112",
-   "sezioni": [
-    "lidl-plus",
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11064016",
-   "prodotto": "Allini Valdobbiadene Prosecco Superiore DOCG",
-   "dettagli": "1 l = 4.88 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "3x 0.75 l",
-   "prezzo": 10.98,
-   "prezzo_precedente": 16.47,
-   "sconto_pct": 33,
-   "prezzo_effettivo": 10.98,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 33
-   },
-   "scade_prima": null,
-   "categoria": "Champagne, spumante & Co. / Prosecco",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/allini-valdobbiadene-prosecco-superiore-docg/p11064016",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11144601",
-   "prodotto": "Carosio Riso Carnaroli",
-   "dettagli": "Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "100% Italiano",
-   "prezzo": 2.19,
-   "prezzo_precedente": 2.79,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 2.19,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Scorte alimentari / Riso, pasta e legumi",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/carosio-riso-carnaroli/p11144601",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11000718",
-   "prodotto": "Harvest Basket Patatine fritte",
-   "dettagli": "Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "1 kg confezione",
-   "prezzo": 1.39,
-   "prezzo_precedente": 1.79,
-   "sconto_pct": 22,
-   "prezzo_effettivo": 1.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 22
-   },
-   "scade_prima": null,
-   "categoria": "Cibo congelato (Cibo congelato) / Piatti pronti surgelati",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/harvest-basket-patatine-fritte/p11000718",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11146349",
-   "prodotto": "Kania Maionese",
-   "dettagli": "1 l = 2.78 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "500 ml confezione",
-   "prezzo": 1.39,
-   "prezzo_precedente": 1.79,
-   "sconto_pct": 22,
-   "prezzo_effettivo": 1.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 22
-   },
-   "scade_prima": null,
-   "categoria": "Oli, spezie e salse / Salse e condimenti",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/kania-maionese/p11146349",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11143121",
-   "prodotto": "Milbona Profiteroles",
-   "dettagli": "1 kg = 6.42 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "450 g confezione",
-   "prezzo": 2.89,
-   "prezzo_precedente": 3.65,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 2.89,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Formaggi, latticini e uova / Dolci",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/milbona-profiteroles/p11143121",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
    "id": "11031236",
    "prodotto": "Latteria Mascarpone",
    "dettagli": "1 kg = 5.16 € · Con Lidl Plus · Dal 17.12. al 27.12.",
@@ -978,6 +780,31 @@
    "fine": "2026-12-27"
   },
   {
+   "id": "11526112",
+   "prodotto": "Gastronomia Di Mare Bistecca di tonno pinna gialla",
+   "dettagli": "1 kg = 27.07 € · Con Lidl Plus · Dal 17.12. al 27.12.",
+   "formato": "140 g confezione",
+   "prezzo": 3.79,
+   "prezzo_precedente": 4.99,
+   "sconto_pct": 24,
+   "prezzo_effettivo": 3.79,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 24
+   },
+   "scade_prima": null,
+   "categoria": "Pesce e frutti di mare",
+   "valido_dal": "17.12.",
+   "valido_al": "27.12.",
+   "url": "https://www.lidl.it/p/gastronomia-di-mare-bistecca-di-tonno-pinna-gialla/p11526112",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-17",
+   "fine": "2026-12-27"
+  },
+  {
    "id": "11145793",
    "prodotto": "Bocconcini di salsiccia",
    "dettagli": "1 kg = 6.36 € · Dal 23.12. al 27.12.",
@@ -1170,6 +997,106 @@
    "valido_dal": null,
    "valido_al": null,
    "url": "https://www.lidl.it/p/deluxe-filetti-di-alici-marinate/p11141574",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11144348",
+   "prodotto": "Deluxe Girasoli al nero di seppia con ripieno al salmone",
+   "dettagli": null,
+   "formato": "250 g confezione",
+   "prezzo": 1.79,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 1.79,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Piatti pronti / Pasta fresca e impasti",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-girasoli-al-nero-di-seppia-con-ripieno-al-salmone/p11144348",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11031216",
+   "prodotto": "Deluxe Medaglioni con gamberi e lime",
+   "dettagli": "1 kg = 7.16 €",
+   "formato": "Gamberi e lime",
+   "prezzo": 1.79,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 1.79,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Piatti pronti / Pasta fresca e impasti",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-medaglioni-con-gamberi-e-lime/p11031216",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11040972",
+   "prodotto": "Deluxe Risotto Carnaroli",
+   "dettagli": "1 kg = 8.52 €",
+   "formato": "210 g confezione",
+   "prezzo": 1.79,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 1.79,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Scorte alimentari / Zuppe e salse",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-risotto-carnaroli/p11040972",
+   "sezioni": [
+    "deluxe"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11145914",
+   "prodotto": "Deluxe Coppa al ginepro",
+   "dettagli": "1 kg = 22.90 €",
+   "formato": "100 g confezione",
+   "prezzo": 2.29,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 2.29,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Salumi e affettati",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/deluxe-coppa-al-ginepro/p11145914",
    "sezioni": [
     "deluxe"
    ],
