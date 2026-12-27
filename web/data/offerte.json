@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T11:54:48.254686+00:00",
+ "aggiornato": "2026-12-27T12:01:54.452721+00:00",
  "periodi": {
   "MPreis": "VEN 11.12.26 – VEN 03.01.27",
   "Lidl": "03.01. – 30.12."
@@ -14,7 +14,7 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 52,
+   "n": 56,
    "periodo": "03.01. – 30.12. (dal sito)"
   }
  ],
@@ -509,7 +509,8 @@
    "valido_al": "27.12.",
    "url": "https://www.lidl.it/p/patate-selenella/p11029600",
    "sezioni": [
-    "lidl-plus"
+    "lidl-plus",
+    "frutta-e-verdura"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-21",
@@ -961,6 +962,131 @@
    "valido_dal": "21.12.",
    "valido_al": "27.12.",
    "url": "https://www.lidl.it/p/ananas/p11150912",
+   "sezioni": [
+    "frutta-e-verdura"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-21",
+   "fine": "2026-12-27"
+  },
+  {
+   "id": "11029883",
+   "prodotto": "Mango",
+   "dettagli": "Dal 21.12. al 27.12.",
+   "formato": "Al pezzo",
+   "prezzo": 0.99,
+   "prezzo_precedente": 1.49,
+   "sconto_pct": 33,
+   "prezzo_effettivo": 0.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 33
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / La frutta",
+   "valido_dal": "21.12.",
+   "valido_al": "27.12.",
+   "url": "https://www.lidl.it/p/mango/p11029883",
+   "sezioni": [
+    "frutta-e-verdura"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-21",
+   "fine": "2026-12-27"
+  },
+  {
+   "id": "11151128",
+   "prodotto": "Finocchio",
+   "dettagli": null,
+   "formato": "Al kg",
+   "prezzo": 1.39,
+   "prezzo_precedente": 1.79,
+   "sconto_pct": 22,
+   "prezzo_effettivo": 1.39,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 22
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / Verdure",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/finocchio/p11151128",
+   "sezioni": [
+    "frutta-e-verdura"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11151151",
+   "prodotto": "Sedano verde",
+   "dettagli": null,
+   "formato": "Al pezzo",
+   "prezzo": 0.99,
+   "prezzo_precedente": 1.49,
+   "sconto_pct": 33,
+   "prezzo_effettivo": 0.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 33
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / Verdure",
+   "valido_dal": null,
+   "valido_al": null,
+   "url": "https://www.lidl.it/p/sedano-verde/p11151151",
+   "sezioni": [
+    "frutta-e-verdura"
+   ],
+   "negozio": "Lidl",
+   "inizio": null,
+   "fine": null
+  },
+  {
+   "id": "11214488",
+   "prodotto": "Noci",
+   "dettagli": "1 kg = 6.98 € · Con Lidl Plus · Dal 21.12. al 27.12.",
+   "formato": "400g confezione",
+   "prezzo": 2.79,
+   "prezzo_precedente": 3.49,
+   "sconto_pct": 20,
+   "prezzo_effettivo": 2.79,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 20
+   },
+   "scade_prima": null,
+   "categoria": "Dolciumi e snack / Frutta secca e noci",
+   "valido_dal": "21.12.",
+   "valido_al": "27.12.",
+   "url": "https://www.lidl.it/p/noci/p11214488",
+   "sezioni": [
+    "frutta-e-verdura"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-21",
+   "fine": "2026-12-27"
+  },
+  {
+   "id": "11107652",
+   "prodotto": "Pomodori ciliegino",
+   "dettagli": "Dal 21.12. al 27.12.",
+   "formato": "1 kg confezione",
+   "prezzo": 3.49,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 3.49,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / Verdure",
+   "valido_dal": "21.12.",
+   "valido_al": "27.12.",
+   "url": "https://www.lidl.it/p/pomodori-ciliegino/p11107652",
    "sezioni": [
     "frutta-e-verdura"
    ],
@@ -1463,8 +1589,7 @@
    "valido_al": "03.01.",
    "url": "https://www.lidl.it/p/alesto-mix-di-frutta-secca-e-noci/p11006110",
    "sezioni": [
-    "lidl-plus",
-    "lidl-mega-offerte"
+    "lidl-plus"
    ],
    "negozio": "Lidl",
    "inizio": "2026-12-30",
@@ -1738,31 +1863,6 @@
    "valido_dal": "30.12.",
    "valido_al": "03.01.",
    "url": "https://www.lidl.it/p/snack-day-cornetti/p11008709",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-30",
-   "fine": "2027-01-03"
-  },
-  {
-   "id": "11143905",
-   "prodotto": "Peroni Birra",
-   "dettagli": "1 l = 1.91 · Dal 30.12. al 03.01.",
-   "formato": "3x 330 ml confezione",
-   "prezzo": 1.89,
-   "prezzo_precedente": 2.79,
-   "sconto_pct": 32,
-   "prezzo_effettivo": 1.89,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 32
-   },
-   "scade_prima": null,
-   "categoria": "Birra e sidro",
-   "valido_dal": "30.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/peroni-birra/p11143905",
    "sezioni": [
     "lidl-mega-offerte"
    ],
