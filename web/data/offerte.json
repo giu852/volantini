@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T12:01:54.452721+00:00",
+ "aggiornato": "2026-12-28T14:44:46.549771+00:00",
  "periodi": {
   "MPreis": "VEN 11.12.26 – VEN 03.01.27",
   "Lidl": "03.01. – 30.12."
@@ -14,57 +14,11 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 56,
+   "n": 19,
    "periodo": "03.01. – 30.12. (dal sito)"
   }
  ],
  "volantini": [
-  {
-   "negozio": "Lidl",
-   "id": "offerte-valide-dal-17-12-al-27-12-volantino-settimanale-NAZ-ASS",
-   "titolo": "Volantino settimanale",
-   "nome": "Offerte valide dal 17/12 al 27/12",
-   "dal": "2026-12-17",
-   "al": "2026-12-27",
-   "url": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale-NAZ-ASS/ar/65",
-   "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a26579-e438-7dc8-9bee-155fe7fe8ceb/Offerte-valide-dal-17-12-al-27-12-Volantino-settimanale-00.pdf",
-   "pagine": 85,
-   "pagine_cibo": [
-    1,
-    2,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    13,
-    16,
-    17,
-    19,
-    20,
-    21,
-    24,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    36,
-    37,
-    49,
-    53,
-    68,
-    70,
-    71,
-    84
-   ],
-   "stato": "sito"
-  },
   {
    "negozio": "Lidl",
    "id": "offerte-valide-dal-28-12-al-6-01-volantino-settimanale-NAZ-MSB-ASS",
@@ -78,12 +32,12 @@
    "pagine_cibo": [
     2,
     3,
+    4,
     7,
     8,
     9,
     10,
     11,
-    12,
     13,
     14,
     15,
@@ -109,24 +63,6 @@
     72,
     73,
     78
-   ],
-   "stato": "sito"
-  },
-  {
-   "negozio": "Lidl",
-   "id": "offerte-valide-dal-17-12-al-27-12-fresca-e-conveniente",
-   "titolo": "Fresca e conveniente",
-   "nome": "Offerte valide dal 17/12 al 27/12",
-   "dal": "2026-12-17",
-   "al": "2026-12-28",
-   "url": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-fresca-e-conveniente/ar/100",
-   "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a2646d-1361-79c4-b7c7-258dc8f98a22/Offerte-valide-dal-17-12-al-27-12-Fresca-e-conveniente-00.pdf",
-   "pagine": 6,
-   "pagine_cibo": [
-    1,
-    2,
-    3,
-    6
    ],
    "stato": "sito"
   },
@@ -465,986 +401,6 @@
    "fine": "2027-01-03"
   },
   {
-   "id": "11115702",
-   "prodotto": "Arance",
-   "dettagli": "1 kg = 1.00 € · Con Lidl Plus · Dal 21.12. al 27.12.",
-   "formato": "2 kg rete",
-   "prezzo": 1.99,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 33,
-   "prezzo_effettivo": 1.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 33
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "21.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/arance/p11115702",
-   "sezioni": [
-    "lidl-plus",
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-21",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11029600",
-   "prodotto": "Ryneczek Lidla Patate Selenella",
-   "dettagli": "1 kg = 1.46 € · Con Lidl Plus · Dal 21.12. al 27.12.",
-   "formato": "1,5 kg rete",
-   "prezzo": 2.19,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 26,
-   "prezzo_effettivo": 2.19,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 26
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / Verdure",
-   "valido_dal": "21.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/patate-selenella/p11029600",
-   "sezioni": [
-    "lidl-plus",
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-21",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11140229",
-   "prodotto": "Salsiccia di suino alla toscana",
-   "dettagli": "1 kg = 6.58 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "500 g confezione",
-   "prezzo": 3.29,
-   "prezzo_precedente": 4.19,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 3.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/salsiccia-di-suino-alla-toscana/p11140229",
-   "sezioni": [
-    "lidl-plus",
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11141700",
-   "prodotto": "Hamburger di tacchino",
-   "dettagli": "1 kg = 6.23 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "4x 100 g confezione",
-   "prezzo": 2.49,
-   "prezzo_precedente": 3.39,
-   "sconto_pct": 26,
-   "prezzo_effettivo": 2.49,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 26
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/hamburger-di-tacchino/p11141700",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11148537",
-   "prodotto": "Gastronomia Di Mare Insalata di mare con verdure",
-   "dettagli": "1 kg = 9.22 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "650 g confezione",
-   "prezzo": 5.99,
-   "prezzo_precedente": 7.49,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 5.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/gastronomia-di-mare-insalata-di-mare-con-verdure/p11148537",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11139889",
-   "prodotto": "Ocean Sea Sughi pronti per pasta e risotti",
-   "dettagli": "1 kg = 6.63 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "300 g confezione",
-   "prezzo": 1.99,
-   "prezzo_precedente": 2.55,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 1.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Cibo congelato (Cibo congelato) / Pesce e frutti di mare surgelati",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/ocean-sea-sughi-pronti-per-pasta-e-risotti/p11139889",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11526112",
-   "prodotto": "Gastronomia Di Mare Bistecca di tonno pinna gialla",
-   "dettagli": "1 kg = 27.07 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "140 g confezione",
-   "prezzo": 3.79,
-   "prezzo_precedente": 4.99,
-   "sconto_pct": 24,
-   "prezzo_effettivo": 3.79,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 24
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/gastronomia-di-mare-bistecca-di-tonno-pinna-gialla/p11526112",
-   "sezioni": [
-    "lidl-plus",
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11064016",
-   "prodotto": "Allini Valdobbiadene Prosecco Superiore DOCG",
-   "dettagli": "1 l = 4.88 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "3x 0.75 l",
-   "prezzo": 10.98,
-   "prezzo_precedente": 16.47,
-   "sconto_pct": 33,
-   "prezzo_effettivo": 10.98,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 33
-   },
-   "scade_prima": null,
-   "categoria": "Champagne, spumante & Co. / Prosecco",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/allini-valdobbiadene-prosecco-superiore-docg/p11064016",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11144601",
-   "prodotto": "Carosio Riso Carnaroli",
-   "dettagli": "Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "100% Italiano",
-   "prezzo": 2.19,
-   "prezzo_precedente": 2.79,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 2.19,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Scorte alimentari / Riso, pasta e legumi",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/carosio-riso-carnaroli/p11144601",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11000718",
-   "prodotto": "Harvest Basket Patatine fritte",
-   "dettagli": "Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "1 kg confezione",
-   "prezzo": 1.39,
-   "prezzo_precedente": 1.79,
-   "sconto_pct": 22,
-   "prezzo_effettivo": 1.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 22
-   },
-   "scade_prima": null,
-   "categoria": "Cibo congelato (Cibo congelato) / Piatti pronti surgelati",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/harvest-basket-patatine-fritte/p11000718",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11146349",
-   "prodotto": "Kania Maionese",
-   "dettagli": "1 l = 2.78 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "500 ml confezione",
-   "prezzo": 1.39,
-   "prezzo_precedente": 1.79,
-   "sconto_pct": 22,
-   "prezzo_effettivo": 1.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 22
-   },
-   "scade_prima": null,
-   "categoria": "Oli, spezie e salse / Salse e condimenti",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/kania-maionese/p11146349",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11143121",
-   "prodotto": "Milbona Profiteroles",
-   "dettagli": "1 kg = 6.42 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "450 g confezione",
-   "prezzo": 2.89,
-   "prezzo_precedente": 3.65,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 2.89,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Formaggi, latticini e uova / Dolci",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/milbona-profiteroles/p11143121",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11031236",
-   "prodotto": "Latteria Mascarpone",
-   "dettagli": "1 kg = 5.16 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "250 g confezione",
-   "prezzo": 1.29,
-   "prezzo_precedente": 1.69,
-   "sconto_pct": 23,
-   "prezzo_effettivo": 1.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 23
-   },
-   "scade_prima": null,
-   "categoria": "Formaggi, latticini e uova / Formaggio",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/latteria-mascarpone/p11031236",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11141223",
-   "prodotto": "Falanghina Benevento IGP",
-   "dettagli": "1 l = 2.52 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "750 ml bottiglia",
-   "prezzo": 1.89,
-   "prezzo_precedente": 2.49,
-   "sconto_pct": 24,
-   "prezzo_effettivo": 1.89,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 24
-   },
-   "scade_prima": null,
-   "categoria": "Vino / Vino bianco",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/falanghina-benevento-igp/p11141223",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11008643",
-   "prodotto": "Montepulciano d'Abruzzo DOP",
-   "dettagli": "1 l = 1.59 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "1.5 l bottiglia",
-   "prezzo": 2.39,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 2.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Vino / Vino rosso",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/montepulciano-d-abruzzo-dop/p11008643",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11006399",
-   "prodotto": "Massari Limoncino",
-   "dettagli": "1 l = 4.84 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "700 ml bottiglia",
-   "prezzo": 3.39,
-   "prezzo_precedente": 4.29,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 3.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Spiriti / Liquore",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/massari-limoncino/p11006399",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11147300",
-   "prodotto": "Favorina Marrons glacés in pezzi",
-   "dettagli": "1kg = 11.96 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "250g confezione",
-   "prezzo": 2.99,
-   "prezzo_precedente": 3.79,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 2.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / Biscotti e pasticcini",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/favorina-marrons-glaces-in-pezzi/p11147300",
-   "sezioni": [
-    "lidl-plus",
-    "favorina"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11030023",
-   "prodotto": "Clementine",
-   "dettagli": "1 kg = 0.99 € · Dal 17.12. al 27.12.",
-   "formato": "1,5 kg rete",
-   "prezzo": 1.49,
-   "prezzo_precedente": 2.49,
-   "sconto_pct": 40,
-   "prezzo_effettivo": 1.49,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 40
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/clementine/p11030023",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11150914",
-   "prodotto": "Avocado",
-   "dettagli": "Dal 17.12. al 27.12.",
-   "formato": "Al pezzo",
-   "prezzo": 0.99,
-   "prezzo_precedente": 1.49,
-   "sconto_pct": 33,
-   "prezzo_effettivo": 0.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 33
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/avocado/p11150914",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11150912",
-   "prodotto": "Ananas",
-   "dettagli": "Dal 21.12. al 27.12.",
-   "formato": "Al kg",
-   "prezzo": 0.99,
-   "prezzo_precedente": 1.29,
-   "sconto_pct": 23,
-   "prezzo_effettivo": 0.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 23
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "21.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/ananas/p11150912",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-21",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11029883",
-   "prodotto": "Mango",
-   "dettagli": "Dal 21.12. al 27.12.",
-   "formato": "Al pezzo",
-   "prezzo": 0.99,
-   "prezzo_precedente": 1.49,
-   "sconto_pct": 33,
-   "prezzo_effettivo": 0.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 33
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "21.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/mango/p11029883",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-21",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11151128",
-   "prodotto": "Finocchio",
-   "dettagli": null,
-   "formato": "Al kg",
-   "prezzo": 1.39,
-   "prezzo_precedente": 1.79,
-   "sconto_pct": 22,
-   "prezzo_effettivo": 1.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 22
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / Verdure",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/finocchio/p11151128",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11151151",
-   "prodotto": "Sedano verde",
-   "dettagli": null,
-   "formato": "Al pezzo",
-   "prezzo": 0.99,
-   "prezzo_precedente": 1.49,
-   "sconto_pct": 33,
-   "prezzo_effettivo": 0.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 33
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / Verdure",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/sedano-verde/p11151151",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11214488",
-   "prodotto": "Noci",
-   "dettagli": "1 kg = 6.98 € · Con Lidl Plus · Dal 21.12. al 27.12.",
-   "formato": "400g confezione",
-   "prezzo": 2.79,
-   "prezzo_precedente": 3.49,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 2.79,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / Frutta secca e noci",
-   "valido_dal": "21.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/noci/p11214488",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-21",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11107652",
-   "prodotto": "Pomodori ciliegino",
-   "dettagli": "Dal 21.12. al 27.12.",
-   "formato": "1 kg confezione",
-   "prezzo": 3.49,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 3.49,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / Verdure",
-   "valido_dal": "21.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/pomodori-ciliegino/p11107652",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-21",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11142745",
-   "prodotto": "Macinato misto di suino e bovino",
-   "dettagli": "1 kg = 7.38 € · Dal 17.12. al 27.12.",
-   "formato": "500 g confezione",
-   "prezzo": 3.69,
-   "prezzo_precedente": 4.99,
-   "sconto_pct": 26,
-   "prezzo_effettivo": 3.69,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 26
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Carne di maiale",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/macinato-misto-di-suino-e-bovino/p11142745",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11143816",
-   "prodotto": "Tagliata di petto di pollo",
-   "dettagli": "1 kg = 9.11 € · Dal 17.12. al 27.12.",
-   "formato": "350 g confezione",
-   "prezzo": 3.19,
-   "prezzo_precedente": 3.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 3.19,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/tagliata-di-petto-di-pollo/p11143816",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11141571",
-   "prodotto": "Fusi di pollo",
-   "dettagli": "1 kg = 3.99 € · Dal 17.12. al 27.12.",
-   "formato": "800 g confezione",
-   "prezzo": 3.19,
-   "prezzo_precedente": 3.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 3.19,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/fusi-di-pollo/p11141571",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11145793",
-   "prodotto": "Bocconcini di salsiccia",
-   "dettagli": "1 kg = 6.36 € · Dal 23.12. al 27.12.",
-   "formato": "250 g confezione",
-   "prezzo": 1.59,
-   "prezzo_precedente": 2.29,
-   "sconto_pct": 30,
-   "prezzo_effettivo": 1.59,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 30
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Carne di maiale",
-   "valido_dal": "23.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/bocconcini-di-salsiccia/p11145793",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-23",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11141418",
-   "prodotto": "Dal Salumiere Trancio di speck stagionato",
-   "dettagli": "Dal 23.12. al 27.12.",
-   "formato": "Al kg",
-   "prezzo": 6.99,
-   "prezzo_precedente": 9.99,
-   "sconto_pct": 30,
-   "prezzo_effettivo": 6.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 30
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Salumi e affettati",
-   "valido_dal": "23.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/dal-salumiere-trancio-di-speck-stagionato/p11141418",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-23",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11143294",
-   "prodotto": "Italiamo Provolone Valpadana DOP piccante",
-   "dettagli": "1 kg = 7.63 € · Dal 23.12. al 27.12.",
-   "formato": "300 g confezione",
-   "prezzo": 2.29,
-   "prezzo_precedente": 3.29,
-   "sconto_pct": 30,
-   "prezzo_effettivo": 2.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 30
-   },
-   "scade_prima": null,
-   "categoria": "Formaggi, latticini e uova / Formaggio",
-   "valido_dal": "23.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/italiamo-provolone-valpadana-dop-piccante/p11143294",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-23",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11041315",
-   "prodotto": "Crownfield Fiocchi d'avena",
-   "dettagli": "1 kg = 0.89 € · Dal 23.12. al 27.12.",
-   "formato": "2x 500 g",
-   "prezzo": 0.89,
-   "prezzo_precedente": 1.78,
-   "sconto_pct": 50,
-   "prezzo_effettivo": 0.89,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 50
-   },
-   "scade_prima": null,
-   "categoria": "Muesli e creme spalmabili / Muesli e cereali",
-   "valido_dal": "23.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/crownfield-fiocchi-d-avena/p11041315",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-23",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11000271",
-   "prodotto": "Nautica Salmone Norvegese affumicato",
-   "dettagli": "Dal 17.12. al 27.12.",
-   "formato": "500 g confezione",
-   "prezzo": 7.99,
-   "prezzo_precedente": 9.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 7.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/nautica-salmone-norvegese-affumicato/p11000271",
-   "sezioni": [
-    "deluxe"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11142420",
-   "prodotto": "Deluxe Sugo all'astice americano",
-   "dettagli": "Dal 17.12. al 27.12.",
-   "formato": "150 g confezione",
-   "prezzo": 1.29,
-   "prezzo_precedente": 1.69,
-   "sconto_pct": 23,
-   "prezzo_effettivo": 1.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 23
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/deluxe-sugo-all-astice-americano/p11142420",
-   "sezioni": [
-    "deluxe"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11146406",
-   "prodotto": "Deluxe Salmone norvegese affumicato con pepe rosa",
-   "dettagli": "1 kg = 42.90 €",
-   "formato": "100 g confezione",
-   "prezzo": 4.29,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 4.29,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/deluxe-salmone-norvegese-affumicato-con-pepe-rosa/p11146406",
-   "sezioni": [
-    "deluxe"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11141574",
-   "prodotto": "Deluxe Filetti di alici marinate",
-   "dettagli": "1 kg = 19.93 €",
-   "formato": "Con scorze di limone e olio extra vergine",
-   "prezzo": 2.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 2.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": null,
-   "valido_al": null,
-   "url": "https://www.lidl.it/p/deluxe-filetti-di-alici-marinate/p11141574",
-   "sezioni": [
-    "deluxe"
-   ],
-   "negozio": "Lidl",
-   "inizio": null,
-   "fine": null
-  },
-  {
-   "id": "11148330",
-   "prodotto": "Favorina Pandoro con gocce di cioccolato",
-   "dettagli": "Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "1 kg confezione",
-   "prezzo": 4.49,
-   "prezzo_precedente": 5.49,
-   "sconto_pct": 18,
-   "prezzo_effettivo": 4.49,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 18
-   },
-   "scade_prima": null,
-   "categoria": "Panificio / Pasticcini",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/favorina-pandoro-con-gocce-di-cioccolato/p11148330",
-   "sezioni": [
-    "favorina"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11000519",
-   "prodotto": "Favorina Biscotti di pasta frolla di Natale",
-   "dettagli": "1 kg = 4.98 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "600 g confezione",
-   "prezzo": 2.99,
-   "prezzo_precedente": 3.79,
-   "sconto_pct": 21,
-   "prezzo_effettivo": 2.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 21
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / Biscotti e pasticcini",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/favorina-biscotti-di-pasta-frolla-di-natale/p11000519",
-   "sezioni": [
-    "favorina"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
-   "id": "11151501",
-   "prodotto": "Favorina Stollen con marzapane",
-   "dettagli": "1 kg = 4.65 € · Con Lidl Plus · Dal 17.12. al 27.12.",
-   "formato": "750 g confezione",
-   "prezzo": 3.49,
-   "prezzo_precedente": 4.49,
-   "sconto_pct": 22,
-   "prezzo_effettivo": 3.49,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 22
-   },
-   "scade_prima": null,
-   "categoria": "Panificio / Toast e prodotti da forno a lunga conservazione",
-   "valido_dal": "17.12.",
-   "valido_al": "27.12.",
-   "url": "https://www.lidl.it/p/favorina-stollen-con-marzapane/p11151501",
-   "sezioni": [
-    "favorina"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-17",
-   "fine": "2026-12-27"
-  },
-  {
    "id": "11029903",
    "prodotto": "Avocado",
    "dettagli": "1 kg = 3.56 € · Con Lidl Plus · Dal 28.12. al 03.01.",
@@ -1546,6 +502,108 @@
    "fine": "2027-01-06"
   },
   {
+   "id": "11029973",
+   "prodotto": "Pere Abate",
+   "dettagli": "Con Lidl Plus · Dal 04.01. al 06.01.",
+   "formato": "1kg confezione",
+   "prezzo": 1.99,
+   "prezzo_precedente": 2.99,
+   "sconto_pct": 33,
+   "prezzo_effettivo": 1.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 33
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / La frutta",
+   "valido_dal": "04.01.",
+   "valido_al": "06.01.",
+   "url": "https://www.lidl.it/p/pere-abate/p11029973",
+   "sezioni": [
+    "lidl-plus"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2027-01-04",
+   "fine": "2027-01-06"
+  },
+  {
+   "id": "12325531",
+   "prodotto": "Arance Tarocco",
+   "dettagli": "1 kg = 1.00 € · Con Lidl Plus · Dal 04.01. al 06.01.",
+   "formato": "3 kg rete",
+   "prezzo": 2.99,
+   "prezzo_precedente": 3.99,
+   "sconto_pct": 25,
+   "prezzo_effettivo": 2.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 25
+   },
+   "scade_prima": null,
+   "categoria": "Frutta e verdura / La frutta",
+   "valido_dal": "04.01.",
+   "valido_al": "06.01.",
+   "url": "https://www.lidl.it/p/arance-tarocco/p12325531",
+   "sezioni": [
+    "lidl-plus"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2027-01-04",
+   "fine": "2027-01-06"
+  },
+  {
+   "id": "11140011",
+   "prodotto": "Salsiccia di suino alla mantovana",
+   "dettagli": "1 kg = 7.63 € · Con Lidl Plus · Dal 28.12. al 06.01.",
+   "formato": "300 g confezione",
+   "prezzo": 2.29,
+   "prezzo_precedente": 2.99,
+   "sconto_pct": 23,
+   "prezzo_effettivo": 2.29,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 23
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Carne di maiale",
+   "valido_dal": "28.12.",
+   "valido_al": "06.01.",
+   "url": "https://www.lidl.it/p/salsiccia-di-suino-alla-mantovana/p11140011",
+   "sezioni": [
+    "lidl-plus",
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-28",
+   "fine": "2027-01-06"
+  },
+  {
+   "id": "11662178",
+   "prodotto": "Roastbeef all'Inglese",
+   "dettagli": "1 kg = 29.88 € · Con Lidl Plus · Dal 28.12. al 06.01.",
+   "formato": "80 g confezione",
+   "prezzo": 2.39,
+   "prezzo_precedente": 2.99,
+   "sconto_pct": 20,
+   "prezzo_effettivo": 2.39,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 20
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Salumi e affettati",
+   "valido_dal": "28.12.",
+   "valido_al": "06.01.",
+   "url": "https://www.lidl.it/p/roastbeef-all-inglese/p11662178",
+   "sezioni": [
+    "lidl-plus",
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-28",
+   "fine": "2027-01-06"
+  },
+  {
    "id": "11146907",
    "prodotto": "Gastronomia Di Mare Filetti di alici marinate",
    "dettagli": "1 kg (sgocc.) = 15.50 € · Con Lidl Plus · Dal 28.12. al 06.01.",
@@ -1594,6 +652,56 @@
    "negozio": "Lidl",
    "inizio": "2026-12-30",
    "fine": "2027-01-03"
+  },
+  {
+   "id": "11209024",
+   "prodotto": "Butcher'S Trancio di coppa di suino",
+   "dettagli": "Dal 28.12. al 06.01.",
+   "formato": "Al kg",
+   "prezzo": 6.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 6.99,
+   "promo": {
+    "tipo": "altro",
+    "testo": ""
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Carne di maiale",
+   "valido_dal": "28.12.",
+   "valido_al": "06.01.",
+   "url": "https://www.lidl.it/p/butcher-s-trancio-di-coppa-di-suino/p11209024",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-28",
+   "fine": "2027-01-06"
+  },
+  {
+   "id": "11140221",
+   "prodotto": "Petto di pollo intero",
+   "dettagli": "Dal 28.12. al 06.01.",
+   "formato": "Al kg",
+   "prezzo": 6.49,
+   "prezzo_precedente": 7.99,
+   "sconto_pct": 19,
+   "prezzo_effettivo": 6.49,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 19
+   },
+   "scade_prima": null,
+   "categoria": "Carne e pollame / Pollame",
+   "valido_dal": "28.12.",
+   "valido_al": "06.01.",
+   "url": "https://www.lidl.it/p/petto-di-pollo-intero/p11140221",
+   "sezioni": [
+    "carne-e-pesce"
+   ],
+   "negozio": "Lidl",
+   "inizio": "2026-12-28",
+   "fine": "2027-01-06"
   },
   {
    "id": "11030020",
@@ -1669,106 +777,6 @@
    "negozio": "Lidl",
    "inizio": "2026-12-28",
    "fine": "2027-01-03"
-  },
-  {
-   "id": "11209024",
-   "prodotto": "Butcher'S Trancio di coppa di suino",
-   "dettagli": "Dal 28.12. al 06.01.",
-   "formato": "Al kg",
-   "prezzo": 6.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 6.99,
-   "promo": {
-    "tipo": "altro",
-    "testo": ""
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Carne di maiale",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/butcher-s-trancio-di-coppa-di-suino/p11209024",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
-  },
-  {
-   "id": "11140221",
-   "prodotto": "Petto di pollo intero",
-   "dettagli": "Dal 28.12. al 06.01.",
-   "formato": "Al kg",
-   "prezzo": 6.49,
-   "prezzo_precedente": 7.99,
-   "sconto_pct": 19,
-   "prezzo_effettivo": 6.49,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 19
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/petto-di-pollo-intero/p11140221",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
-  },
-  {
-   "id": "11140011",
-   "prodotto": "Salsiccia di suino alla mantovana",
-   "dettagli": "1 kg = 7.63 € · Con Lidl Plus · Dal 28.12. al 06.01.",
-   "formato": "300 g confezione",
-   "prezzo": 2.29,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 23,
-   "prezzo_effettivo": 2.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 23
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Carne di maiale",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/salsiccia-di-suino-alla-mantovana/p11140011",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
-  },
-  {
-   "id": "11662178",
-   "prodotto": "Roastbeef all'Inglese",
-   "dettagli": "1 kg = 29.88 € · Con Lidl Plus · Dal 28.12. al 06.01.",
-   "formato": "80 g confezione",
-   "prezzo": 2.39,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 2.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Salumi e affettati",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/roastbeef-all-inglese/p11662178",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
   },
   {
    "id": "11140216",
