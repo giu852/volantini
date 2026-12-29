@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T14:44:46.549771+00:00",
+ "aggiornato": "2026-12-29T13:52:12.123454+00:00",
  "periodi": {
   "MPreis": "VEN 11.12.26 – VEN 03.01.27",
   "Lidl": "03.01. – 30.12."
@@ -30,14 +30,15 @@
    "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a2a2e4-aa64-7454-87dc-60372d963086/Offerte-valide-dal-28-12-al-6-01-Volantino-settimanale-00.pdf",
    "pagine": 80,
    "pagine_cibo": [
+    1,
     2,
     3,
-    4,
     7,
     8,
     9,
     10,
     11,
+    12,
     13,
     14,
     15,
@@ -48,21 +49,20 @@
     21,
     22,
     23,
+    24,
     25,
     30,
     31,
-    61,
     62,
+    63,
     64,
     65,
     66,
-    67,
     68,
     69,
     71,
     72,
-    73,
-    78
+    73
    ],
    "stato": "sito"
   },
@@ -75,12 +75,9 @@
    "al": "2027-01-06",
    "url": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-28-12-al-6-01-fresca-e-conveniente/ar/100",
    "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a2a327-4cc5-72bc-a859-98e03122ba99/Offerte-valide-dal-28-12-al-6-01-Fresca-e-conveniente-00.pdf",
-   "pagine": 6,
+   "pagine": 1,
    "pagine_cibo": [
-    1,
-    2,
-    3,
-    4
+    1
    ],
    "stato": "sito"
   }
