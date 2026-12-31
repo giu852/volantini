@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-30T13:03:53.123532+00:00",
+ "aggiornato": "2026-12-31T13:23:36.319479+00:00",
  "periodi": {
   "MPreis": "VEN 11.12.26 – VEN 03.01.27",
-  "Lidl": "03.01. – 30.12."
+  "Lidl": "2/11 – 11/11"
  },
  "fonti": [
   {
@@ -14,8 +14,8 @@
   {
    "nome": "Lidl",
    "ok": true,
-   "n": 19,
-   "periodo": "03.01. – 30.12. (dal sito)"
+   "n": 8,
+   "periodo": "2/11 – 11/11 (inserite a mano)"
   }
  ],
  "volantini": [
@@ -30,8 +30,10 @@
    "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a2a2e4-aa64-7454-87dc-60372d963086/Offerte-valide-dal-28-12-al-6-01-Volantino-settimanale-00.pdf",
    "pagine": 80,
    "pagine_cibo": [
+    1,
     2,
     3,
+    4,
     7,
     8,
     9,
@@ -66,7 +68,7 @@
     73,
     78
    ],
-   "stato": "sito"
+   "stato": "da_leggere"
   },
   {
    "negozio": "Lidl",
@@ -81,7 +83,7 @@
    "pagine_cibo": [
     1
    ],
-   "stato": "sito"
+   "stato": "da_leggere"
   }
  ],
  "offerte": [
@@ -400,482 +402,121 @@
    "fine": "2027-01-03"
   },
   {
-   "id": "11029903",
-   "prodotto": "Avocado",
-   "dettagli": "1 kg = 3.56 € · Con Lidl Plus · Dal 28.12. al 03.01.",
-   "formato": "700 g rete",
-   "prezzo": 2.49,
-   "prezzo_precedente": 3.49,
-   "sconto_pct": 28,
-   "prezzo_effettivo": 2.49,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 28
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "28.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/avocado/p11029903",
-   "sezioni": [
-    "lidl-plus",
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-03"
-  },
-  {
-   "id": "11150945",
-   "prodotto": "Mirtilli",
-   "dettagli": "1 kg = 11.98 € · Con Lidl Plus · Dal 28.12. al 03.01.",
-   "formato": "400g confezione",
-   "prezzo": 4.79,
-   "prezzo_precedente": 5.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 4.79,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "28.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/mirtilli/p11150945",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-03"
-  },
-  {
-   "id": "11030015",
-   "prodotto": "Ryneczek Lidla Uva scura senza semi",
-   "dettagli": "1 kg = 4.38 € · Con Lidl Plus · Dal 28.12. al 03.01.",
-   "formato": "500g confezione",
-   "prezzo": 2.19,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 26,
-   "prezzo_effettivo": 2.19,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 26
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "28.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/uva-scura-senza-semi/p11030015",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-03"
-  },
-  {
-   "id": "11151149",
-   "prodotto": "Zucca Butternut",
-   "dettagli": "Con Lidl Plus · Dal 04.01. al 06.01.",
-   "formato": "Sfusa al kg",
+   "prodotto": "Broccoli",
+   "dettagli": "Dal 5/11 · 1 kg = 1,98 €",
+   "formato": "500 g",
    "prezzo": 0.99,
-   "prezzo_precedente": 1.49,
-   "sconto_pct": 33,
+   "prezzo_precedente": 1.69,
+   "sconto_pct": 41,
    "prezzo_effettivo": 0.99,
    "promo": {
     "tipo": "sconto",
-    "valore": 33
+    "valore": 41
    },
    "scade_prima": null,
-   "categoria": "Frutta e verdura / Verdure",
-   "valido_dal": "04.01.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/zucca-butternut/p11151149",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2027-01-04",
-   "fine": "2027-01-06"
+   "negozio": "Lidl"
   },
   {
-   "id": "11029973",
-   "prodotto": "Pere Abate",
-   "dettagli": "Con Lidl Plus · Dal 04.01. al 06.01.",
-   "formato": "1kg confezione",
-   "prezzo": 1.99,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 33,
-   "prezzo_effettivo": 1.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 33
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "04.01.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/pere-abate/p11029973",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2027-01-04",
-   "fine": "2027-01-06"
-  },
-  {
-   "id": "12325531",
-   "prodotto": "Arance Tarocco",
-   "dettagli": "1 kg = 1.00 € · Con Lidl Plus · Dal 04.01. al 06.01.",
-   "formato": "3 kg rete",
-   "prezzo": 2.99,
+   "prodotto": "Arance",
+   "dettagli": "Dal 5/11 · 1 kg = 1,40 €",
+   "formato": "2 kg, rete",
+   "prezzo": 2.79,
    "prezzo_precedente": 3.99,
-   "sconto_pct": 25,
-   "prezzo_effettivo": 2.99,
+   "sconto_pct": 30,
+   "prezzo_effettivo": 2.79,
    "promo": {
     "tipo": "sconto",
-    "valore": 25
+    "valore": 30
    },
    "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "04.01.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/arance-tarocco/p12325531",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2027-01-04",
-   "fine": "2027-01-06"
+   "negozio": "Lidl"
   },
   {
-   "id": "11140011",
-   "prodotto": "Salsiccia di suino alla mantovana",
-   "dettagli": "1 kg = 7.63 € · Con Lidl Plus · Dal 28.12. al 06.01.",
-   "formato": "300 g confezione",
-   "prezzo": 2.29,
-   "prezzo_precedente": 2.99,
+   "prodotto": "Salmone norvegese affumicato Deluxe, con pistacchio",
+   "dettagli": "1 kg = 32,90 €",
+   "formato": "100 g",
+   "prezzo": 3.29,
+   "prezzo_precedente": 4.29,
    "sconto_pct": 23,
-   "prezzo_effettivo": 2.29,
+   "prezzo_effettivo": 3.29,
    "promo": {
     "tipo": "sconto",
     "valore": 23
    },
    "scade_prima": null,
-   "categoria": "Carne e pollame / Carne di maiale",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/salsiccia-di-suino-alla-mantovana/p11140011",
-   "sezioni": [
-    "lidl-plus",
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
+   "negozio": "Lidl"
   },
   {
-   "id": "11662178",
-   "prodotto": "Roastbeef all'Inglese",
-   "dettagli": "1 kg = 29.88 € · Con Lidl Plus · Dal 28.12. al 06.01.",
-   "formato": "80 g confezione",
-   "prezzo": 2.39,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 2.39,
+   "prodotto": "Pistacchi californiani Alesto, tostati",
+   "dettagli": "Con Lidl Plus · 1 kg = 13,00 €",
+   "formato": "250 g",
+   "prezzo": 3.25,
+   "prezzo_precedente": 4.25,
+   "sconto_pct": 23,
+   "prezzo_effettivo": 3.25,
    "promo": {
     "tipo": "sconto",
-    "valore": 20
+    "valore": 23
    },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Salumi e affettati",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/roastbeef-all-inglese/p11662178",
-   "sezioni": [
-    "lidl-plus",
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
+   "scade_prima": "08.11.",
+   "negozio": "Lidl"
   },
   {
-   "id": "11146907",
-   "prodotto": "Gastronomia Di Mare Filetti di alici marinate",
-   "dettagli": "1 kg (sgocc.) = 15.50 € · Con Lidl Plus · Dal 28.12. al 06.01.",
-   "formato": "180 g (sgocc.) confezione",
-   "prezzo": 2.79,
-   "prezzo_precedente": 3.49,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 2.79,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 20
-   },
-   "scade_prima": null,
-   "categoria": "Pesce e frutti di mare",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/gastronomia-di-mare-filetti-di-alici-marinate/p11146907",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
-  },
-  {
-   "id": "11006110",
-   "prodotto": "Alesto Mix di frutta secca e noci",
-   "dettagli": "1 kg = 9.95 € · Con Lidl Plus · Dal 30.12. al 03.01.",
-   "formato": "200 g confezione",
-   "prezzo": 1.99,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 33,
-   "prezzo_effettivo": 1.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 33
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / Biscotti e pasticcini",
-   "valido_dal": "30.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/alesto-mix-di-frutta-secca-e-noci/p11006110",
-   "sezioni": [
-    "lidl-plus"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-30",
-   "fine": "2027-01-03"
-  },
-  {
-   "id": "11209024",
-   "prodotto": "Butcher'S Trancio di coppa di suino",
-   "dettagli": "Dal 28.12. al 06.01.",
-   "formato": "Al kg",
-   "prezzo": 6.99,
+   "prodotto": "Tonno Rio Mare all'olio d'oliva",
+   "dettagli": "Pescato a canna · 1 kg = 10,96 €",
+   "formato": "9 × 80 g",
+   "prezzo": 7.89,
    "prezzo_precedente": null,
    "sconto_pct": null,
-   "prezzo_effettivo": 6.99,
+   "prezzo_effettivo": 7.89,
+   "promo": {
+    "tipo": "sottocosto"
+   },
+   "scade_prima": null,
+   "negozio": "Lidl"
+  },
+  {
+   "prodotto": "Mutti polpa di pomodoro",
+   "dettagli": "1 kg = 1,50 €",
+   "formato": "3 × 300 g",
+   "prezzo": 1.35,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 1.35,
+   "promo": {
+    "tipo": "sottocosto"
+   },
+   "scade_prima": null,
+   "negozio": "Lidl"
+  },
+  {
+   "prodotto": "Dash detersivo liquido",
+   "dettagli": "1 l = 3,33 €",
+   "formato": "3 × 900 ml",
+   "prezzo": 8.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 8.99,
+   "promo": {
+    "tipo": "sottocosto"
+   },
+   "scade_prima": null,
+   "negozio": "Lidl"
+  },
+  {
+   "prodotto": "Cavolo rosso",
+   "dettagli": "Dal 5/11",
+   "formato": "al kg",
+   "prezzo": 0.98,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 0.98,
    "promo": {
     "tipo": "altro",
     "testo": ""
    },
    "scade_prima": null,
-   "categoria": "Carne e pollame / Carne di maiale",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/butcher-s-trancio-di-coppa-di-suino/p11209024",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
-  },
-  {
-   "id": "11140221",
-   "prodotto": "Petto di pollo intero",
-   "dettagli": "Dal 28.12. al 06.01.",
-   "formato": "Al kg",
-   "prezzo": 6.49,
-   "prezzo_precedente": 7.99,
-   "sconto_pct": 19,
-   "prezzo_effettivo": 6.49,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 19
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/petto-di-pollo-intero/p11140221",
-   "sezioni": [
-    "carne-e-pesce"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
-  },
-  {
-   "id": "11030020",
-   "prodotto": "Uva bianca senza semi",
-   "dettagli": "1 kg = 3.98 € · Dal 28.12. al 06.01.",
-   "formato": "500 g confezione",
-   "prezzo": 1.99,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 33,
-   "prezzo_effettivo": 1.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 33
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/uva-bianca-senza-semi/p11030020",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
-  },
-  {
-   "id": "11113446",
-   "prodotto": "Clementine",
-   "dettagli": "Dal 28.12. al 06.01.",
-   "formato": "1 kg rete",
-   "prezzo": 1.29,
-   "prezzo_precedente": 1.99,
-   "sconto_pct": 35,
-   "prezzo_effettivo": 1.29,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 35
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / La frutta",
-   "valido_dal": "28.12.",
-   "valido_al": "06.01.",
-   "url": "https://www.lidl.it/p/clementine/p11113446",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-06"
-  },
-  {
-   "id": "11029670",
-   "prodotto": "Carote del Fucino IGP",
-   "dettagli": "1 kg = 1.24 € · Dal 28.12. al 03.01.",
-   "formato": "800 g confezione",
-   "prezzo": 0.99,
-   "prezzo_precedente": 1.59,
-   "sconto_pct": 37,
-   "prezzo_effettivo": 0.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 37
-   },
-   "scade_prima": null,
-   "categoria": "Frutta e verdura / Verdure",
-   "valido_dal": "28.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/carote-del-fucino-igp/p11029670",
-   "sezioni": [
-    "frutta-e-verdura"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-28",
-   "fine": "2027-01-03"
-  },
-  {
-   "id": "11140216",
-   "prodotto": "Salsiccia di tacchino",
-   "dettagli": "1 kg = 4.64 € · Dal 30.12. al 03.01.",
-   "formato": "450 g confezione",
-   "prezzo": 2.09,
-   "prezzo_precedente": 2.99,
-   "sconto_pct": 30,
-   "prezzo_effettivo": 2.09,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 30
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Pollame",
-   "valido_dal": "30.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/salsiccia-di-tacchino/p11140216",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-30",
-   "fine": "2027-01-03"
-  },
-  {
-   "id": "11040794",
-   "prodotto": "Milbona Scamorza",
-   "dettagli": "1 kg = 5.63 € · Dal 30.12. al 03.01.",
-   "formato": "300 g confezione",
-   "prezzo": 1.69,
-   "prezzo_precedente": 2.49,
-   "sconto_pct": 32,
-   "prezzo_effettivo": 1.69,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 32
-   },
-   "scade_prima": null,
-   "categoria": "Formaggi, latticini e uova / Formaggio",
-   "valido_dal": "30.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/milbona-scamorza/p11040794",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-30",
-   "fine": "2027-01-03"
-  },
-  {
-   "id": "11141360",
-   "prodotto": "Dal Salumiere Spianata piccante",
-   "dettagli": "1 kg = 13.75 € · Dal 30.12. al 03.01.",
-   "formato": "120 g confezione",
-   "prezzo": 1.65,
-   "prezzo_precedente": 2.39,
-   "sconto_pct": 30,
-   "prezzo_effettivo": 1.65,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 30
-   },
-   "scade_prima": null,
-   "categoria": "Carne e pollame / Salumi e affettati",
-   "valido_dal": "30.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/dal-salumiere-spianata-piccante/p11141360",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-30",
-   "fine": "2027-01-03"
-  },
-  {
-   "id": "11008709",
-   "prodotto": "Snack Day Cornetti",
-   "dettagli": "1 kg = 3.48 € · Dal 30.12. al 03.01.",
-   "formato": "2x 200 g",
-   "prezzo": 1.39,
-   "prezzo_precedente": 2.78,
-   "sconto_pct": 50,
-   "prezzo_effettivo": 1.39,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 50
-   },
-   "scade_prima": null,
-   "categoria": "Dolciumi e snack / Snack salati",
-   "valido_dal": "30.12.",
-   "valido_al": "03.01.",
-   "url": "https://www.lidl.it/p/snack-day-cornetti/p11008709",
-   "sezioni": [
-    "lidl-mega-offerte"
-   ],
-   "negozio": "Lidl",
-   "inizio": "2026-12-30",
-   "fine": "2027-01-03"
+   "negozio": "Lidl"
   }
  ]
 }
