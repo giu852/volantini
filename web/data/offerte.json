@@ -1,15 +1,15 @@
 {
- "aggiornato": "2026-12-31T13:23:36.319479+00:00",
+ "aggiornato": "2027-01-01T13:54:16.303867+00:00",
  "periodi": {
-  "MPreis": "VEN 11.12.26 – VEN 03.01.27",
+  "MPreis": "VEN 01.01. – VEN15.01.",
   "Lidl": "2/11 – 11/11"
  },
  "fonti": [
   {
    "nome": "MPreis",
    "ok": true,
-   "n": 18,
-   "periodo": "VEN 11.12.26 – VEN 03.01.27"
+   "n": 20,
+   "periodo": "VEN 01.01. – VEN15.01."
   },
   {
    "nome": "Lidl",
@@ -33,7 +33,7 @@
     1,
     2,
     3,
-    4,
+    6,
     7,
     8,
     9,
@@ -50,7 +50,6 @@
     21,
     22,
     23,
-    24,
     25,
     30,
     31,
@@ -60,7 +59,6 @@
     64,
     65,
     66,
-    67,
     68,
     69,
     71,
@@ -88,13 +86,13 @@
  ],
  "offerte": [
   {
-   "prodotto": "Brimi burro Sciaves",
+   "prodotto": "Latteria Vipiteno burro",
    "dettagli": null,
-   "formato": "250 g",
-   "prezzo": 2.49,
-   "prezzo_precedente": 3.99,
-   "sconto_pct": 38,
-   "prezzo_effettivo": 2.49,
+   "formato": "125 g",
+   "prezzo": 1.19,
+   "prezzo_precedente": 2.19,
+   "sconto_pct": 46,
+   "prezzo_effettivo": 1.19,
    "promo": {
     "tipo": "multi",
     "quantita": 4,
@@ -102,35 +100,17 @@
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Latteria Vipiteno yogurt bianco o alla frutta",
+   "prodotto": "Mila yogurt intero",
    "dettagli": "gusti assortiti",
-   "formato": "500 g",
-   "prezzo": 0.99,
-   "prezzo_precedente": 1.79,
-   "sconto_pct": 45,
-   "prezzo_effettivo": 0.99,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 2,
-    "unita": "vas."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
-  },
-  {
-   "prodotto": "M. Siebenförcher canederli",
-   "dettagli": "refrigerati, gusti assortiti",
-   "formato": "230 - 320 g",
-   "prezzo": 3.49,
-   "prezzo_precedente": 4.99,
-   "sconto_pct": 30,
-   "prezzo_effettivo": 3.49,
+   "formato": "conf. da 2x125 g",
+   "prezzo": 0.69,
+   "prezzo_precedente": 1.29,
+   "sconto_pct": 47,
+   "prezzo_effettivo": 0.69,
    "promo": {
     "tipo": "multi",
     "quantita": 2,
@@ -138,84 +118,100 @@
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Rana lasagne",
-   "dettagli": "refrigerate, gusti assortiti",
-   "formato": "350 g",
-   "prezzo": 5.59,
+   "prodotto": "Brimi mozzarella",
+   "dettagli": null,
+   "formato": "conf. da 2x100 g",
+   "prezzo": 1.49,
+   "prezzo_precedente": 2.79,
+   "sconto_pct": 47,
+   "prezzo_effettivo": 1.49,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 47
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
+  },
+  {
+   "prodotto": "Danone Actimel",
+   "dettagli": "gusti assortiti",
+   "formato": "conf. da 6x100 g",
+   "prezzo": 3.59,
    "prezzo_precedente": null,
    "sconto_pct": null,
-   "prezzo_effettivo": 2.79,
+   "prezzo_effettivo": 1.79,
    "promo": {
     "tipo": "1+1"
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Windegger speck IGP",
-   "dettagli": null,
-   "formato": "400 g",
-   "prezzo": 6.99,
-   "prezzo_precedente": 11.99,
-   "sconto_pct": 42,
-   "prezzo_effettivo": 6.99,
+   "prodotto": "Strauss \"Schlutzkrapfen",
+   "dettagli": "mezzelune agli spinaci e ricotta, surgelate",
+   "formato": "500 g",
+   "prezzo": 4.59,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 2.29,
    "promo": {
-    "tipo": "sconto",
-    "valore": 42
+    "tipo": "1+1"
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Levoni Levonetto Ungherese",
-   "dettagli": "salame",
+   "prodotto": "Alpenmetzgerei filetto di suino",
+   "dettagli": "conf. da 2 pezzi, valido fino al 13.01.",
    "formato": "al kg",
-   "prezzo": 16.99,
-   "prezzo_precedente": 26.99,
-   "sconto_pct": 37,
-   "prezzo_effettivo": 16.99,
-   "promo": {
-    "tipo": "sconto",
-    "valore": 37
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
-  },
-  {
-   "prodotto": "Mila formaggio a pasta dura Alta Badia",
-   "dettagli": null,
-   "formato": "al kg",
-   "prezzo": 16.99,
-   "prezzo_precedente": 22.1,
+   "prezzo": 9.99,
+   "prezzo_precedente": 12.99,
    "sconto_pct": 23,
-   "prezzo_effettivo": 16.99,
+   "prezzo_effettivo": 9.99,
    "promo": {
     "tipo": "sconto",
     "valore": 23
    },
-   "scade_prima": null,
+   "scade_prima": "13.01.",
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Barilla pasta",
-   "dettagli": "assortita, formati classici",
+   "prodotto": "Mila formaggio da taglio Bela Badia",
+   "dettagli": null,
+   "formato": "al kg",
+   "prezzo": 17.99,
+   "prezzo_precedente": 19.99,
+   "sconto_pct": 10,
+   "prezzo_effettivo": 17.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 10
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
+  },
+  {
+   "prodotto": "De Cecco pasta",
+   "dettagli": "vari formati",
    "formato": "500 g",
-   "prezzo": 0.69,
-   "prezzo_precedente": 1.05,
-   "sconto_pct": 34,
-   "prezzo_effettivo": 0.69,
+   "prezzo": 0.89,
+   "prezzo_precedente": 1.59,
+   "sconto_pct": 44,
+   "prezzo_effettivo": 0.89,
    "promo": {
     "tipo": "multi",
     "quantita": 3,
@@ -223,140 +219,102 @@
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Rieper farina di grano tenero",
-   "dettagli": "tipo 00 blu",
-   "formato": "1 kg",
-   "prezzo": 0.99,
-   "prezzo_precedente": 1.65,
-   "sconto_pct": 40,
-   "prezzo_effettivo": 0.99,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 10,
-    "unita": "conf."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
-  },
-  {
-   "prodotto": "Lindt Lindor cioccolato a tavoletta",
-   "dettagli": "gusti assortiti",
-   "formato": "100 g",
+   "prodotto": "Hengstenberg Knax cetrioli sott‘aceto",
+   "dettagli": "720 ml, gusti assortiti",
+   "formato": "360 g",
    "prezzo": 1.99,
-   "prezzo_precedente": 3.29,
-   "sconto_pct": 40,
+   "prezzo_precedente": 2.89,
+   "sconto_pct": 31,
    "prezzo_effettivo": 1.99,
    "promo": {
     "tipo": "multi",
     "quantita": 2,
-    "unita": "conf."
+    "unita": "vas."
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Darbo confettura",
+   "prodotto": "Loacker Tortina wafer al cioccolato",
    "dettagli": "gusti assortiti",
-   "formato": "450 g",
-   "prezzo": 3.49,
-   "prezzo_precedente": 4.85,
-   "sconto_pct": 28,
-   "prezzo_effettivo": 3.49,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 2,
-    "unita": "vas."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
-  },
-  {
-   "prodotto": "Rapso 100% olio di colza",
-   "dettagli": null,
-   "formato": "750 ml",
-   "prezzo": 3.49,
-   "prezzo_precedente": 5.99,
-   "sconto_pct": 42,
-   "prezzo_effettivo": 3.49,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 2,
-    "unita": "bott."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
-  },
-  {
-   "prodotto": "Nutella",
-   "dettagli": null,
-   "formato": "950 g",
-   "prezzo": 5.99,
-   "prezzo_precedente": 7.49,
-   "sconto_pct": 20,
-   "prezzo_effettivo": 5.99,
-   "promo": {
-    "tipo": "multi",
-    "quantita": 2,
-    "unita": "vas."
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
-  },
-  {
-   "prodotto": "Nescafé Gold",
-   "dettagli": "caffè solubile, aromi diversi",
-   "formato": "200 g",
-   "prezzo": 19.99,
-   "prezzo_precedente": null,
-   "sconto_pct": null,
-   "prezzo_effettivo": 9.99,
-   "promo": {
-    "tipo": "1+1"
-   },
-   "scade_prima": null,
-   "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
-  },
-  {
-   "prodotto": "Coca Cola o Coca Cola Zero",
-   "dettagli": "conf. doppia",
-   "formato": "2x1,5 L PET",
+   "formato": "conf. da 6x21 g",
    "prezzo": 2.99,
-   "prezzo_precedente": 3.69,
-   "sconto_pct": 19,
+   "prezzo_precedente": 4.69,
+   "sconto_pct": 36,
    "prezzo_effettivo": 2.99,
    "promo": {
-    "tipo": "sconto",
-    "valore": 19
+    "tipo": "multi",
+    "quantita": 2,
+    "unita": "conf."
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Cantina Gries Lagrein DOC",
+   "prodotto": "Maruzzella tonno all'olio d'oliva",
    "dettagli": null,
-   "formato": "750 ml",
-   "prezzo": 6.99,
-   "prezzo_precedente": 11.99,
-   "sconto_pct": 42,
-   "prezzo_effettivo": 6.99,
+   "formato": "conf. da 3x80 g",
+   "prezzo": 4.29,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 2.15,
+   "promo": {
+    "tipo": "1+1"
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
+  },
+  {
+   "prodotto": "Handl Tyrol „Kaminwurzerl“",
+   "dettagli": "affumelli",
+   "formato": "100 g",
+   "prezzo": 3.29,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 1.65,
+   "promo": {
+    "tipo": "1+1"
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
+  },
+  {
+   "prodotto": "Moser speck Alto Adige IGP",
+   "dettagli": null,
+   "formato": "450 g",
+   "prezzo": 8.99,
+   "prezzo_precedente": 9.99,
+   "sconto_pct": 10,
+   "prezzo_effettivo": 8.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 10
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
+  },
+  {
+   "prodotto": "Monini olio d‘oliva extra vergine",
+   "dettagli": null,
+   "formato": "1 l",
+   "prezzo": 5.49,
+   "prezzo_precedente": 8.99,
+   "sconto_pct": 39,
+   "prezzo_effettivo": 5.49,
    "promo": {
     "tipo": "multi",
     "quantita": 2,
@@ -364,17 +322,68 @@
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Purina One cibo secco per gatti",
-   "dettagli": "gusti assortiti",
-   "formato": "800 g",
-   "prezzo": 3.99,
-   "prezzo_precedente": 5.89,
-   "sconto_pct": 32,
-   "prezzo_effettivo": 3.99,
+   "prodotto": "Lavazza caffè Qualità Rossa",
+   "dettagli": "macinato",
+   "formato": "conf. da 4x250 g",
+   "prezzo": 13.99,
+   "prezzo_precedente": 17.99,
+   "sconto_pct": 22,
+   "prezzo_effettivo": 13.99,
+   "promo": {
+    "tipo": "sconto",
+    "valore": 22
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
+  },
+  {
+   "prodotto": "Jacobs Cronat",
+   "dettagli": "caffè solubile, aroma dolce o intenso",
+   "formato": "200 g",
+   "prezzo": 14.99,
+   "prezzo_precedente": null,
+   "sconto_pct": null,
+   "prezzo_effettivo": 7.5,
+   "promo": {
+    "tipo": "1+1"
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
+  },
+  {
+   "prodotto": "Red Bull Energy Drink",
+   "dettagli": "assortito",
+   "formato": "250 ml",
+   "prezzo": 0.99,
+   "prezzo_precedente": 1.79,
+   "sconto_pct": 45,
+   "prezzo_effettivo": 0.99,
+   "promo": {
+    "tipo": "multi",
+    "quantita": 2,
+    "unita": "latt."
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
+  },
+  {
+   "prodotto": "Forst Premium birra",
+   "dettagli": null,
+   "formato": "conf. da 3 bottiglie x330 ml",
+   "prezzo": 1.79,
+   "prezzo_precedente": 2.35,
+   "sconto_pct": 24,
+   "prezzo_effettivo": 1.79,
    "promo": {
     "tipo": "multi",
     "quantita": 2,
@@ -382,24 +391,42 @@
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
-   "prodotto": "Finish Powerball tabs XXL o polvere",
-   "dettagli": "detersivo per lavastoviglie, assortito",
-   "formato": "439 - 3.000 g",
-   "prezzo": 10.99,
+   "prodotto": "Wilhelm Walch Lagrein DOC",
+   "dettagli": null,
+   "formato": "750 ml",
+   "prezzo": 7.99,
+   "prezzo_precedente": 10.49,
+   "sconto_pct": 24,
+   "prezzo_effettivo": 7.99,
+   "promo": {
+    "tipo": "multi",
+    "quantita": 2,
+    "unita": "bott."
+   },
+   "scade_prima": null,
+   "negozio": "MPreis",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
+  },
+  {
+   "prodotto": "Soled scatola di fazzoletti",
+   "dettagli": "4 veli",
+   "formato": "80 pezzi",
+   "prezzo": 1.89,
    "prezzo_precedente": null,
    "sconto_pct": null,
-   "prezzo_effettivo": 5.5,
+   "prezzo_effettivo": 0.94,
    "promo": {
     "tipo": "1+1"
    },
    "scade_prima": null,
    "negozio": "MPreis",
-   "inizio": "2026-12-11",
-   "fine": "2027-01-03"
+   "inizio": "2027-01-01",
+   "fine": "2027-01-15"
   },
   {
    "prodotto": "Broccoli",
